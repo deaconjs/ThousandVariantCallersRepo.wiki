@@ -1,1 +1,1 @@
-SNV Callers
+Welcome to the Thousand Variant Callers survey. The pages on the right contain tabular data that links out to richer information, study, and download links. Contributions are welcome!
