@@ -70,6 +70,18 @@
 
 ### vardict
 
+author quote: "Calls SNV, MNV, InDels, complex and structural variants, performs local realignments on the fly. Performance scales linearly to sequencing depth. Performs amplicon aware variant calling for polymerase chain reaction (PCR)-based targeted sequencing often used in diagnostic settings. Is able to detect PCR artifacts. Detects differences in somatic and loss of heterozygosity variants between paired samples."
+
+comments: Efficient with ultra deep seq. calls complex variants (same read, multiple vars). filters PCR artifacts. Estimates SV allele frequency. Large insertions not yet called. inter-chromosomal fusion not yet called. can perform amplicon-aware calling but for single samples only.
+
+validated vs: GATK UG/HC, Freebayes, varscan, pindel, scalpel, manta, lumpy
+
+used by: SomaticSeq, RAVE, bcbio
+
+benchmarked in: bcb8
+
+
+
 ### gridss
 
 ### sv-bay
