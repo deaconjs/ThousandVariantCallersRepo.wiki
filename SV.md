@@ -82,7 +82,7 @@
 
 ### skald
 
-[top](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/SV/_edit#structural-variant-callers)
+[top](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/SV#structural-variant-callers)
 
 ### devro
 
@@ -104,7 +104,7 @@
 
 ### speedseq
 
-[top](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/SV/_edit#structural-variant-callers)
+[top](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/SV#structural-variant-callers)
 
 ### Lumpy
 
@@ -126,7 +126,7 @@
 
 ### sv-m
 
-[top](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/SV/_edit#structural-variant-callers)
+[top](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/SV#structural-variant-callers)
 
 ### pesv-fisher
 
@@ -148,7 +148,7 @@
 
 ### BreakPointer
 
-[top](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/SV/_edit#structural-variant-callers)
+[top](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/SV#structural-variant-callers)
 
 ### CLEVER
 
@@ -170,7 +170,7 @@
 
 ### hydra
 
-[top](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/SV/_edit#structural-variant-callers)
+[top](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/SV#structural-variant-callers)
 
 ### AGE
 
@@ -188,4 +188,4 @@
 
 ### PEMer
 
-[top](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/SV/_edit#structural-variant-callers)
+[top](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/SV#structural-variant-callers)
