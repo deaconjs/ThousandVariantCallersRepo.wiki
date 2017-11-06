@@ -38,7 +38,7 @@
 |[cnvhitseq](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/CNV#ncvhitseq)|2012|Imperial College London|[study](https://genomebiology.biomedcentral.com/articles/10.1186/gb-2012-13-12-r120)|[source](https://sourceforge.net/projects/cnvhitseq/)|
 |[conifer](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/CNV#conifer)|2012|U Wash Seattle|[study](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3409265/)|[source](http://conifer.sourceforge.net/)|
 |[contra](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/CNV#contra)|2012|Peter MacCallum Cancer Centre|[study](https://www.ncbi.nlm.nih.gov/pubmed/22474122)|[source](https://sourceforge.net/projects/contra-cnv/)|
-|[erds](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/CNV#erds|2012||[study](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3511991/)||
+|[erds](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/CNV#erds)|2012||[study](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3511991/)||
 |[exomedepth](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/CNV#exomedepth)|2012|U Cambridge, Negentsev|[study](http://bioinformatics.oxfordjournals.org/content/28/21/2747.long)|[source](https://cran.r-project.org/web/packages/ExomeDepth/index.html)|
 |[magnolya](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/CNV#magnolya)|2012|Netherlands Bioinformatics Centre|[study](https://www.ncbi.nlm.nih.gov/pubmed/23047563)|[source](https://sourceforge.net/projects/magnolya/)|
 |[xhmm](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/CNV#xhmm)|2012|Mt Sinai, Purcell|[study](http://www.cell.com/AJHG/abstract/S0002-9297%2812%2900417-X)|[source](http://atgu.mgh.harvard.edu/xhmm/index.shtml)|
@@ -53,7 +53,7 @@
 |[copyseq](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/CNV#copyseq)|2010||[study](http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1000988)|[source](http://www.mybiosoftware.com/copyseq-1-7-1-discovery-copy-number-genotyping-genomic-structural-variants.html)|
 |[freec](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/CNV#freec)|2010|Institut Curie, Barillot|[study](http://bioinformatics.oxfordjournals.org/content/27/2/268.short)|[source](http://boevalab.com/FREEC/)|
 |[novelseq](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/CNV#novelseq)|2010||[study](https://www.ncbi.nlm.nih.gov/pubmed/20385726)|[source](http://novelseq.sourceforge.net/Home)|
-|[rsw-seq](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/CNV#rsw-seq|2010||[study](https://www.ncbi.nlm.nih.gov/pubmed/20718989/)|[source](http://compbio.med.harvard.edu/Supplements/BMCBioinfo10-2.html)|
+|[rsw-seq](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/CNV#rsw-seq)|2010||[study](https://www.ncbi.nlm.nih.gov/pubmed/20718989/)|[source](http://compbio.med.harvard.edu/Supplements/BMCBioinfo10-2.html)|
 |[cmds](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/CNV#cmds)|2009|WashU St Louis, Province|[study](http://bioinformatics.oxfordjournals.org/content/26/4/464.full)|[source](https://dsgweb.wustl.edu/qunyuan/software/cmds/)|
 |[cnv-seq](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/CNV#cnv-seq)|2009||[study](https://www.ncbi.nlm.nih.gov/pubmed/19267900/)|[source](http://tiger.dbs.nus.edu.sg/CNV-seq/)|
 |[rdxplorer](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/CNV#rdxplorer)|2009|Cold Spring Harbor|[study](https://www.ncbi.nlm.nih.gov/pubmed/19657104)|[source](http://rdxplorer.sourceforge.net/)|
