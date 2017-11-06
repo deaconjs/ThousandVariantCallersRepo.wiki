@@ -49,98 +49,98 @@
 |[crisp](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/SNV#crisp)|2010||[study](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2881398/)|[source](https://sites.google.com/site/vibansal/software/crisp)|
 |[indelocator](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/SNV#indelocator)||CGA/Broad||[source](http://archive.broadinstitute.org/cancer/cga/indelocator)|
 
-### MuSe
+### muse
 
 ### sinvict 
 
 ### multigems
 
-### SomaticSeq
+### somaticseq
 
 ### discosnp
 
 ### 2kplus2
 
-### ExScalibur
+### exscalibur
 
-### multiSNV
+### multisnv
 
 ### rarevator
 
-### SNV-PPILP
+### snv-ppilp
 
-### Platypus
+### platypus
 
 ### baysic
 
-### HapMuC
+### hapmuc
 
-### SNPest
+### snpest
 
-### VariantMaster
+### variantmaster
 
-### Mutect (1 & 2)
+### mutect (1 & 2)
 
-### EBCall
+### ebcall
 
-### Shearwater
+### shearwater
 
-### Shimmer
+### shimmer
 
 ### bubbleparse
 
-### Cake
+### cake
 
-### Denovogear
+### denovogear
 
-### qSNP
+### qsnp
 
 ### rvd
 
-### Seurat
+### seurat
 
-### SNPTools
+### snptools
 
 ### vcmm
 
 ### vip
 
-### Virmid
+### virmid
 
-### VarScan2
+### varscan2
 
-### JointSNVMix
+### jointsnvmix
 
-### LoFreq
+### lofreq
 
-### Strelka
+### strelka
 
-### Atlas2
+### atlas2
 
-### CoNAn-SNV
+### conan-snv
 
 ### cortex
 
-### DeepSNV
+### deepsnv
 
-### GeMS
+### gems
 
 ### impute2
 
-### Somatic_Sniper
+### somatic_sniper
 
-### Bambino
+### bambino
 
-### freeBayes
+### freebayes
 
-### MutationSeq
+### mutationseq
 
-### SNVer
+### snver
 
 ### syzygy
 
-### VipR
+### vipr
 
-### CRISP
+### crisp
 
-### indeLocator
+### indelocator
