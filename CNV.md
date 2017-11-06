@@ -5,7 +5,7 @@
 |[cnvkit](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/CNV#cnvkit)|2016|UCSF|[study](http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1004873)|[source](http://cnvkit.readthedocs.io/en/stable/index.html)|
 |[erds-pe](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/CNV#erds-pe)|2016||[study](https://www.computer.org/csdl/proceedings/bibm/2016/1611/00/07822508-abs.html)|[source](https://github.com/microtan0902/erds-pe)|
 |[popsv](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/CNV#popsv)|2016|McGill U Canada, Bourque|[study](http://biorxiv.org/content/early/2016/05/09/034165)|[source](https://github.com/jmonlong/PopSV/blob/master/5-FAQ.md)|
-|[triocnv](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/CNV#triocnv)|2016)|||
+|[triocnv](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/CNV#triocnv)|2016|Harbin Institute of Technology China|[study](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4907378/)|[source](https://github.com/yongzhuang/TrioCNV)|
 |[as-genseng](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/CNV#as-genseng)|2015|UNC Chapel Hill|[study](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4538801/)|[source](https://sourceforge.net/projects/asgenseng/)|
 |[codex](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/CNV#codex)|2015|U Penn Philadelphia|[study](https://www.ncbi.nlm.nih.gov/pubmed/25618849)|[source](http://www.bioconductor.org/packages/devel/bioc/html/CODEX.html)|
 |[conserting](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/CNV#conserting)|2015|St Jude|[study](https://www.ncbi.nlm.nih.gov/pubmed/25938371)|[source](http://www.stjuderesearch.org/site/lab/zhang)|
