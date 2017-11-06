@@ -1,3 +1,5 @@
+## SNP Variant Callers
+
 |caller|pubyear|from|study|source|
 |------|-------|----|-----|------|
 |[muse](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/SNV#muse)|2016|MD Anderson Cancer Center|[study](https://genomebiology.biomedcentral.com/articles/10.1186/s13059-016-1029-6)|[source](http://bioinformatics.mdanderson.org/main/MuSE)|
@@ -69,6 +71,8 @@
 
 ### snv-ppilp
 
+[top](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/SNV#snp-variant-callers)
+
 ### platypus
 
 ### baysic
@@ -88,6 +92,8 @@
 ### shimmer
 
 ### bubbleparse
+
+[top](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/SNV#snp-variant-callers)
 
 ### cake
 
@@ -109,6 +115,8 @@
 
 ### varscan2
 
+[top](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/SNV#snp-variant-callers)
+
 ### jointsnvmix
 
 ### lofreq
@@ -129,6 +137,8 @@
 
 ### somatic_sniper
 
+[top](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/SNV#snp-variant-callers)
+
 ### bambino
 
 ### freebayes
@@ -144,3 +154,5 @@
 ### crisp
 
 ### indelocator
+
+[top](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/SNV#snp-variant-callers)
