@@ -64,7 +64,19 @@
 
 ### svaba 
 
+Author:  perform local assembly to create consensus contigs from sequence reads with
+divergence from the reference, and to apply this procedure to every region of the genome. The
+contigs are then compared to the reference to annotate the variants. By uniting the different
+classes of variant-supporting reads into a single framework, we further expect that this assemblyfirst
+approach would be effective for variants of all sizes and require few parameters
+
+Notes: low memory, fast
+
 ### valor
+
+Author:  (variation using long range information). Briefly, valor searches for both read pair and split clone sequence signatures using the mapping locations of long range sequencing reads, and requires split clones from different pools to cluster at the same putative inversion breakpoints. Ambiguity due to multiple possible pairings of split clones are resolved using an approximation algorithm for the maximal quasi clique problem.
+
+Notes: long range sequencing e.g. 10X Genomics linked-read sequencing, pooled clone sequencing
 
 ### novobreak
 
