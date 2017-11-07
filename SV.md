@@ -105,6 +105,8 @@ Author: we combine both PEM signatures and information about changes in DOC in r
 
 Validated with: gasvpro, breakdancer, lumpy, delly
 
+Algorithm: discordant reads	joint P on paired read and read depth	
+
 Notes: works with paired end or mate pair; analyzes tumor/normal pair concurrently
 
 ### cosmos
@@ -206,6 +208,8 @@ Author: we explored methods for quantifying support for nucleotide-resolved brea
 ### crest
 
 ### genomestrip
+
+Algorithm: discordant reads,reassemble by allele,read-depth,breakpoint database
 
 ### ingap-sv
 
