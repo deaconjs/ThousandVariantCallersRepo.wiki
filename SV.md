@@ -8,7 +8,7 @@
 |[novobreak](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/SV#novobreak)|2017|University of Texas Maryland Anderson Cancer Center|[study](http://www.nature.com/nmeth/journal/v14/n1/full/nmeth.4084.html)|[source](https://github.com/abjonnes/novoBreak)|
 |[vardict](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/SV#vardict)|2016|Astra Zeneca|[study](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4914105/)|[source](https://github.com/AstraZeneca-NGS/VarDict)|
 |[gridss](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/SV#gridss)|2016|Walter and Eliza Hall Institute of Medical Research|[study](http://smbe-2016.p.asnevents.com.au/days/2016-07-05/abstract/35482)|[source](https://github.com/PapenfussLab/gridss/)|
-|[sv-Bay](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/SV#sv-Bay)|2016|Curie Institute|[study](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4896370/)|[source](https://github.com/InstitutCurie/SV-Bay)|
+|[sv-bay](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/SV#sv-bay)|2016|Curie Institute|[study](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4896370/)|[source](https://github.com/InstitutCurie/SV-Bay)|
 |[cosmos](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/SV#cosmos)|2016|Advanced Industrial Science and Technology (AIST), Tokyo|[study](http://nar.oxfordjournals.org/content/44/8/e78)|[source](http://wall-lab.stanford.edu/projects/cosmos/)|
 |[svstat](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/SV#svstat)|2016|Baylor College of Medicine|[study](https://scfbm.biomedcentral.com/articles/10.1186/s13029-016-0051-0)|[source](https://github.com/abjonnes/novoBreak)|
 |[svelter](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/SV#svelter)|2016|University of Michigan|[study](https://genomebiology.biomedcentral.com/articles/10.1186/s13059-016-0993-1)|[source](https://github.com/mills-lab/svelter)|
@@ -80,6 +80,8 @@ Notes: long range sequencing e.g. 10X Genomics linked-read sequencing, pooled cl
 
 ### novobreak
 
+Author: obtains genome-wide local assembly of breakpoints from clusters of reads sharing a set of k-mers uniquely present in a subject genome but not in the reference genome or any control data. When applied to somatic breakpoint detection from matched tumor and normal tissue data, novoBreak first constructs a hash table from the tumor reads, containing all the k-mers, their host reads and frequencies in the set. Next, it filters out k-mers representing reference alleles or sequencing errors, and retains those representing variants or novel sequences not present in the reference genome. It then queries the normal reads and further classifies the k-mers into 1) germline k-mers, those present in both the tumor and the normal genome, and 2) somatic k-mers, those present in the tumor but not the normal genome. Then, novoBreak identifies clusters of read pairs spanning each somatic breakpoint, and assembles each cluster of reads into contigs. By comparing the resulting high-quality contigs with the reference, novoBreak identifies breakpoints and associated SVs. Finally, novoBreak quantifies the amount of the supporting evidences at each breakpoint and outputs a final report.
+
 ### vardict
 
 author quote: "Calls SNV, MNV, InDels, complex and structural variants, performs local realignments on the fly. Performance scales linearly to sequencing depth. Performs amplicon aware variant calling for polymerase chain reaction (PCR)-based targeted sequencing often used in diagnostic settings. Is able to detect PCR artifacts. Detects differences in somatic and loss of heterozygosity variants between paired samples."
@@ -92,15 +94,30 @@ used by: SomaticSeq, RAVE, bcbio
 
 benchmarked in: bcb8
 
-
-
 ### gridss
 
+Author: GRIDSS is composed of an assembler that performs alignment-constrained whole genome breakend assembly using a novel positional de Bruijn graph algorithm and a probabilistic structural variant caller that combines assembly, split read, and read pair evidence in a unified variant scoring model. Our novel assembly approach identifies breakend contigs, that is, contigs assembled from a single side of a breakpoint. By incorporating positional information into the assembly graph GRIDSS performs whole genome assembly of all contigs, with no separation into windows or prior identification of candidate regions required.
+
+Used by: bcbio
+
 ### sv-bay
+Author: we combine both PEM signatures and information about changes in DOC in regions flanking each candidate rearrangement. Our method takes into account GC-content and mappability. The use of a Bayesian framework based on both PEM and DOC information allows us to significantly decrease the level of false positive predictions while retaining high sensitivity. Additionally, SV-Bay infers 15 different types of structural variant from the detected novel genomic adjacencies
+
+Validated with: gasvpro, breakdancer, lumpy, delly
+
+Notes: works with paired end or mate pair; analyzes tumor/normal pair concurrently
 
 ### cosmos
 
+Author: compares the mapping read status of paired-end short reads in a tumor sample with a normal sample in an asymmetric manner: groups of discordant read pairs, which are indicative of SVs, are generated from the tumor sample, following which the groups are filtered against individual discordant read pairs, instead of the group equivalents, in the normal sample to eliminate false positives. Next, we introduce the concept of strand-specific read depth, which allows prioritization of candidate SVs more efficiently than the conventional strand-independent read depth. 
+
+Validated with: Breakdancer, GasVPro, Delly, Lumpy, first using synthetic SVs introduced to hg19 with simulated impurity levels, then using hypermutable mouse ESC model with gamma irradiation
+
+Notes: compares the statistics of the mapped read pairs in tumor samples with isogenic normal control samples in a distinct asymmetric manner
+
 ### svstat
+
+Author: we explored methods for quantifying support for nucleotide-resolved breakpoints of SVs without PE, SR, or DN. all reads are aligned to the reference genome... Recurrent alignment stop or start coordinates indicate candidate breakpoints... Candidate breakpoint regions are paired with each other to form a sequence “library” of candidate junctions. Stack reads are then aligned to the library of candidate SVs, and evidence for each candidate junction (C) is calculated based on 1) the number of bases in the tails aligned to the partner region, and 2) the quality scores of the alignments.
 
 ### svelter
 
