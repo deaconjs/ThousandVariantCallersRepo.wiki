@@ -226,6 +226,8 @@ Notes: outputs SNV/indel. exome-only? population based calls. doesn't output vcf
 
 Validated vs: varscan 2, somatic sniper
 
+Compared by: [Den9](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/Compared#den9), [Van6](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/Compared#den9)
+
 Algorithm: heuristic with beta-binomial error model from pooled normal bams, simply subtract germ line variants for somatic
 
 Description: empirically estimating the distribution of sequencing errors by using a set of non-paired normal samples. Using this approach, we can directly evaluate the discrepancy between the observed allele frequencies and the expected scope of sequencing errors
@@ -243,6 +245,8 @@ Description: exploits the power of a large sample set for precisely defining the
 
 
 ### shimmer
+
+Compared by: [Den9](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/Compared#den9), [Wash7](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/Compared#wash7)
 
 Validated vs: varscan 2, somatic sniper, deepsnv, jointSNVmix 2
 
@@ -308,6 +312,8 @@ Description: [See here](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3245950/). 
 
 ### seurat
 
+Compared by: [Den9](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/Compared#den9), [Wash7](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/Compared#wash7)
+
 Notes: outputs SNV/indel/LOH/SV. somatic calls
 
 Validated vs: varscan 2, strelka, somatic sniper
@@ -346,6 +352,8 @@ Description: A complete data analysis framework for overlapping pool designs, wi
 
 ### virmid
 
+Compared by: [Den9](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/Compared#den9)
+
 Notes: measures purity. Exome only. somatic calls
 
 Validated vs: jointSNVmix 2, strelka, varscan 2, 
@@ -356,6 +364,8 @@ Description: estimate α, the level of impurity, i.e. the admixture of stromal c
 
 
 ### varscan2
+
+Compared by: [Den9](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/Compared#den9), [Wash7](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/Compared#wash7), [Bcb8](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/Compared#bcb8), [Aus4](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/Compared#aus4), [Van6](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/Compared#van6), [Gor4](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/Compared#gor4), [Swi9](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/Compared#swi9)
 
 Notes: Calls SNV/indel/CNV. Mpileups input. somatic calls.
 
@@ -372,6 +382,8 @@ Description: heuristic pairwise comparisons of base calls and normalized sequenc
 
 
 ### jointsnvmix
+
+Compared by: [Aus4](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/Compared#aus4), [Van6](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/Compared#van6), [Swi9](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/Compared#swi9)
 
 Validated vs: compared to identical but non-joint and joint with fisher's exact test
 
@@ -398,6 +410,8 @@ Description: models sequencing run-specific error rates to accurately call varia
 
 
 ### strelka
+
+Compared by: [Den9](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/Compared#den9), [Wash7](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/Compared#wash7), [Barc2](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/Compared#barc2), [Aus4](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/Compared#aus4), [Van6](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/Compared#van6), [Gor4](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/Compared#gor4)
 
 Validated vs: varscan, samtools
 
@@ -439,6 +453,8 @@ Description: extend classical de Bruijn graphs37,38 by colouring the nodes and e
 
 ### deepsnv
 
+Compared by: [Swi9](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/Compared#swi9)
+
 Notes: SNV/indel. for targeted sequencing. population-based calls
 
 Validated vs: varscan 2, crisp, vipr
@@ -476,6 +492,8 @@ Description: statistically estimate the haplotypes underlying the GWAS genotypes
 
 ### somatic_sniper
 
+Compared by: [Den9](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/Compared#den9), [Wash7](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/Compared#wash7), [Aus4](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/Compared#aus4), [Van6](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/Compared#van6), [Gor4](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/Compared#gor4), [Swi9](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/Compared#swi9)
+
 Notes: somatic calls.
 
 Validated vs: snvmix 2
@@ -500,6 +518,8 @@ Description: Bambino's variant detector and assembly viewer are capable of pooli
 
 
 ### freebayes
+
+Compared by: [Bcb8](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/Compared#bcb8), [Bro5](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/Compared#bro5)
 
 Notes: outputs SNV/indel/MNPs
 
@@ -560,6 +580,7 @@ Description: identify rare variants by comparing the distribution of allele coun
 
 
 ### indelocator
+Compared by: [Den9](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/Compared#den9)
 
 Used by: SomaticSeq
 
