@@ -10,7 +10,7 @@
 |no name|2017|MSI classification|Harvard Medical School|[study](https://www.nature.com/articles/ncomms15180)|contact authors|
 
 
-## Other Callers
+## Other Devices
 
 |caller|orig pub|caller class|input type|somatic/denovo|from|validated vs.|cited|used by|compared by|algorithm|features|description|installation|study|source|
 |------|--------|------------|----------|--------------|----|-------------|-----|-------|-----------|---------|--------|-----------|-----------|-----|------|
