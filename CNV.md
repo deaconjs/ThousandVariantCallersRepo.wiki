@@ -60,63 +60,215 @@
 
 ### bic-seq2
 
+Notes: somatic calls. 
+
 ### clamms
+
+Notes: exome input. exome capture data, normalizes GC content
+
+Algorithm: HMM/mixture model
+
+Description: Copy number estimation using Lattice-Aligned Mixture Models. Evaluate the adherence of CNV calls from CLAMMS and four other algorithms to Mendelian inheritance patterns on a pedigree
+
 
 ### cnvkit
 
+Notes: targeted sequencing input. somatic calls. targeted reads, uses off-target reads
+
+Used by: biocondor
+
+Algorithm: CBS algorithm (circular binary segmentation)
+
+Description: CNV detection that takes advantage of both on– and off-target sequencing reads and applies a series of corrections to improve accuracy in copy number calling.
+
+
 ### erds-pe
+
+Algorithm: paired HMM
+
 
 ### popsv
 
+Notes: population-based calls. 
+
+Description: Population-based detection of structural variation from High-Throughput Sequencing
+
+
 ### triocnv
+
+Notes: trio calls. 
 
 ### as-genseng
 
+Notes: combines allele-specific RC with total RC
+
+Algorithm: HMM/model total and allele specific separate
+
+Description: incorporates allele-specific read counts in CNV detection and estimates ASCN using either WGS or WES data
+
+
 ### codex
+
+Notes: exome only. population-based calls. includes terms that specifically remove biases due to GC content, exon length and capture and amplification efficiency, and latent systematic artifacts
+
+Algorithm: Poisson latent factor/recursive segmentation
+
+Description: relies on the availability of multiple samples processed using the same sequencing pipeline. Unlike current approaches, CODEX uses a Poisson log-linear model that is more suitable for discrete count data. The normalization model in CODEX includes terms that specifically remove biases due to GC content, exon length and capture and amplification efficiency, and latent systematic artifacts
+
 
 ### conserting
 
+Notes: Produces CNV/SV calls. dep on bambino, picard
+
+Algorithm: regression tree segmentation
+
+Description: integrate read-depth change with structural variation (SV) identification through an iterative process of segmentation by read depth, segment merging, and localized SV detection. recursive partitioning techniques to find the transition point for read depth changes.
+
+
 ### copywriter
+
+Notes: for targeted sequencing. reference-free
+
+Algorithm: CBS algorithm, uses off-target sequencing reads
+
+Description: exploiting ‘off-target’ sequence reads. CopywriteR allows for extracting uniformly distributed copy number information, can be used without reference, and can be applied to sequencing data obtained from various techniques including chromatin immunoprecipitation and target enrichment on small gene panels
+
 
 ### falcon
 
+Notes: somatic calls. calculates allele-specific copy numbers, deduce clonal history
+
+Algorithm: bivariate mixed Binomial,  Bayesian criterion for count estimates
+
+Description: based on a change-point model on a bivariate mixed Binomial process, which explicitly models the copy numbers of the two chromosome haplotypes and corrects for local allele-specific coverage biases. By using the Binomial distribution rather than a normal approximation, falcon more effectively pools evidence from sites with low coverage
+
+
 ### grom-rd
+
+Notes: wgs, no control req
+
+Description: excessive coverage masking, GC bias mean and variance normalization, GC weighting, dinucleotide repeat bias detection and adjustment, and a size-varying sliding window CNV search.
+
 
 ### modsara
 
+Algorithm: screening and ranking algo
+
+
 ### abscn-seq
+
+Notes: estimates purity & ploidy. exome only. 
+
 
 ### adtex
 
+Notes: estimates purity and ploidy. exome only. testing somatic calling.
+
+Algorithm: HMM
+
+Description: uses two Hidden Markov Models to predict copy number and genotypes and computationally resolves polyploidy/aneuploidy, normal cell contamination and signal baseline shift. Our method makes explicit detection on chromosome arm level events, which are commonly found in tumour samples
+
+
 ### canoes
+
+Notes: exome only. 
+
+Algorithm: models sequence coverage using the negative binomial distribution
+
 
 ### Climat
 
+Notes: estimates LOH. robust to contamination and aneuploidy
+
+Description: takes integrated analysis of read count and allele frequency derived from sequenced tumor samples, and provides extensive data processing procedures including GC-content and mappability correction of read count and quantile nor-malization of B allele frequency
+
+
 ### cnvcapseq
+
+Notes: targeted resequencing input. 
+
+Description: cnvCapSeq integrates evidence from both RD and read pairs (RP) to achieve high breakpoint resolution regardless of coverage uniformity
+
 
 ### cnvoffseq
 
+Description: normalization framework for off-target read depth that is based on local adaptive singular value decomposition (SVD). This method is designed to address the heterogeneity of the underlying data and allows for accurate and precise CNV detection and genotyping in off-target regions.
+
+
 ### cnvrd2
+
+Validated vs: cnvnator, cn.mops
+
+Description: first uses observed read-count ratios to refine segmentation results in one population. Then a linear regression model is applied to adjust the results across multiple populations, in combination with a Bayesian normal mixture model to cluster segmentation scores into groups for individual CN counts.
+
 
 ### m-hmm
 
+Algorithm: HMM
+
+
 ### oncocnv
+
+Notes: amplicon input. 
+
+Description: defining a method to normalize read coverage with a small set of normal control samples and (ii) assigning statistical significance to putative CNAs resulting from the segmentation of normalized profiles
 
 ### patterncnv
 
+Notes: exome only. somatic calls. WIG format bams for speed
+
+Algorithm: compares paired samples
+
+Description: accounts for the read coverage variations between exons while leveraging the consistencies of this variability across different samples
+
+
 ### pyloh
+
+Notes: estimates LOH, purity, ploidy.
+
+Used by: biocondor
+
+Description: deconvolve read mixture to identify reads associated with tumor cells or a particular subclone of tumor cells. Integrate somatic copy number alterations and loss of heterozygosity in a unified probabilistic framework.
+
 
 ### qdnaseq
 
+Notes: shallow depth ok, robust to FFPE
+
+Algorithm: read-depth, no paired analysis needed
+
 ### cnvem
+
+Description: use maximum likelihood to estimate locations and copy numbers of copied regions and implement an expectation-maximization (EM) algorithm
+
 
 ### convex
 
+Notes: exome only. 
+
+Algorithm: HMM
+
+Description: uses ratio of tumour and matched normal average read depths at each exonic region, to predict the copy gain or loss
+
+
 ### excavator
+
+Notes: exome only. efficient processing
+
+Algorithm: read-count/HMM based with 3-step normalization, segmentation
+
+Description: combines a three-step normalization procedure with a novel heterogeneous hidden Markov model algorithm and a calling method that classifies genomic regions into five copy number state
+
 
 ### fishingcnv
 
+Description: compares coverage depth in a test sample against a background distribution of control samples and uses principal component analysis to remove batch effects
+
+
 ### patchwork
+
+Notes: uses WGS input.
+
 
 ### theta
 
