@@ -92,6 +92,8 @@ Used by: SomaticSeq, RAVE, bcbio
 
 Compared by: [bcb8](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/Compared#bcb8)
 
+Algorithm: consensus on realigned soft-clipped reads used as search query 
+
 Description: Calls SNV, MNV, InDels, complex and structural variants, performs local realignments on the fly. Performance scales linearly to sequencing depth. Performs amplicon aware variant calling for polymerase chain reaction (PCR)-based targeted sequencing often used in diagnostic settings. Is able to detect PCR artifacts. Detects differences in somatic and loss of heterozygosity variants between paired samples.
 
 
@@ -108,55 +110,197 @@ Validated vs: gasvpro, breakdancer, lumpy, delly
 
 Notes: works with paired end or mate pair; analyzes tumor/normal pair concurrently
 
+Algorithm: PEM & read coverage with bayesian testing for adjacency
+
 Descripton: we combine both PEM signatures and information about changes in DOC in regions flanking each candidate rearrangement. Our method takes into account GC-content and mappability. The use of a Bayesian framework based on both PEM and DOC information allows us to significantly decrease the level of false positive predictions while retaining high sensitivity. Additionally, SV-Bay infers 15 different types of structural variant from the detected novel genomic adjacencies
+
 
 ### cosmos
 
 Validated vs: Breakdancer, GasVPro, Delly, Lumpy
 
-Notes: somatic caller. compares the statistics of the mapped read pairs in tumor samples with isogenic normal control samples in a distinct asymmetric manner
+Notes: somatic caller. compares the statistics of the mapped read pairs in tumor samples with isogenic normal control samples in a distinct asymmetric manner. fast. mouse model for validation plus synthetic
+
+Algorithm: discordant pair reads, classify, DOC binomial
 
 Description: compares the mapping read status of paired-end short reads in a tumor sample with a normal sample in an asymmetric manner: groups of discordant read pairs, which are indicative of SVs, are generated from the tumor sample, following which the groups are filtered against individual discordant read pairs, instead of the group equivalents, in the normal sample to eliminate false positives. Next, we introduce the concept of strand-specific read depth, which allows prioritization of candidate SVs more efficiently than the conventional strand-independent read depth. 
 
+
 ### svstat
 
-Author: we explored methods for quantifying support for nucleotide-resolved breakpoints of SVs without PE, SR, or DN. all reads are aligned to the reference genome... Recurrent alignment stop or start coordinates indicate candidate breakpoints... Candidate breakpoint regions are paired with each other to form a sequence “library” of candidate junctions. Stack reads are then aligned to the library of candidate SVs, and evidence for each candidate junction (C) is calculated based on 1) the number of bases in the tails aligned to the partner region, and 2) the quality scores of the alignments.
+Description: we explored methods for quantifying support for nucleotide-resolved breakpoints of SVs without PE, SR, or DN. all reads are aligned to the reference genome... Recurrent alignment stop or start coordinates indicate candidate breakpoints... Candidate breakpoint regions are paired with each other to form a sequence “library” of candidate junctions. Stack reads are then aligned to the library of candidate SVs, and evidence for each candidate junction (C) is calculated based on 1) the number of bases in the tails aligned to the partner region, and 2) the quality scores of the alignments.
 
 ### svelter
 
+Notes: Handles complex rearrangements
+
+Description: accurately resolve complex structural genomic rearrangements in whole genomes. Unlike previous “bottom up” strategies that search for deviant signals to infer structural changes, our “top down” approach works by virtually rearranging segments of the genomes in a randomized fashion and attempting to minimize such aberrations relative to the observed characteristics of the sequence data. In this manner, SVelter is able to interrogate many different types of rearrangements, including multi-deletion and duplication-inversion-deletion events as well as distinct overlapping variants on homologous chromosomes
+
 ### skald
+
+Notes: detects >50nt deletion structural variants
+
+Description: combines calls from two tools (Breakdancer and GenomeStrip) with calibrated filters and clinical interpretation rules.
+
 
 [top](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/SV#structural-variant-callers)
 
+
 ### devro
+
+Notes: population: paired end/depth of coverage
+
 
 ### seq2c
 
+Notes: From AstraZeneca, inactive
+
+
 ### manta
+
+Notes: produces SV and indel calls. runs on trios. Parallelized for clusters. handles degraded FFPE samples, uses pedigree-consistency and cosmic for validation. faster than delly
+
+Validated vs: pindel, delly
+
+Used by: bcbio, bioconda
+
+Algorithm: breakend graph/assembly
+
+Description: provides scoring models for germline analysis of diploid individuals and somatic analysis of tumor-normal sample pairs, with additional applications under development for RNA-Seq, de novo variants, and unmatched tumors.  less than a tenth of the time that comparable methods require
+
 
 ### metasv
 
+Validated vs: pindel, BreakSeq2, LUMPY, BreakDancer, Delly, CNVNator, MindTheGap
+
+Used by: bioconda, [bcbio](http://blog.bina.com/read/metasv-integration-in-bcbio)
+
+Algorithm: merge then assemble: pindel, BreakSeq2, LUMPY, BreakDancer, Delly, CNVNator, MindTheGap
+
+Notes: consensus caller
+
+Description: merging SVs from multiple tools for all types of SVs. It also analyzes soft-clipped reads from alignment to detect insertions accurately since existing tools underestimate insertion SVs. Local assembly in combination with dynamic programming is used to improve breakpoint resolution. Paired-end and coverage information is used to predict SV genotypes.
+
+
 ### wham
+
+Notes: de novo calls. requires bwa. does association testing
+
+Validated vs: lumpy, delly, softsearch
+
+Used by: bcbio, biocondor
+
+Compared by: [Bcb8](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/Compared#bcb8)
+
+Algorithm: mate-pair & split read mapping, soft-clipping, alternative alignment, consensus sequence based evidence
+
+Description: pinpoint SVs in pooled and genotypic data associated with phenotypic variation. uses split-read, mate-pair, and alternative alignments to find the other SV breakpoint. Positions in the pileup where three or more primary reads share the same breakpoint are interrogated as a putative SV. Use SA and XA cigar tags as alternative alignment locations, cluster those. SW align clipped consensus to alternative locations. intra-chromosomal require min 2 reads. 
+
 
 ### breakmer
 
+Notes: For targeted sequencing. somatic calls. 
+
+Validated vs: crest, meerkat, breakdancer, pindel
+
+Algorithm: soft clip, identify kmers in reads but not in reference
+
+Description: uses a ‘kmer’ strategy to assemble misaligned sequence reads for predicting insertions, deletions, inversions, tandem duplications and translocations at base-pair resolution in targeted resequencing data. Variants are predicted by realigning an assembled consensus sequence created from sequence reads that were abnormally aligned to the reference genome
+
+
 ### indelminer
+
+Notes: outputs indels only. simple de novo, somatic calls. validatin against synthetic variants introduced to chr22 and the na18507 data set. recommended to align  with gatk indelRealigner
+
+Validated vs: samtools, pindel, prism
+
+Algorithm: split-read, paired-end, soft-clipped. align unmapped reads at both ends to look for indels
+
+Description: uses a split-read approach to identify the precise breakpoints for indels of size less than a user specified threshold, and supplements that with a paired-end approach to identify larger variants that are frequently missed with the split-read approach
+
 
 ### breakseek
 
+Notes: describes parameters for competitors, works reasonable well for all size indels, estimates level of heterozygosity
+
+Validated vs: pindel, lumpy, crest, soapindel, breakdancer, prism, delly
+
+Algorithm: soft-clipping/breakread break points, paired-end span to validate indel, sophisticated probabilistic scoring model
+
+Description: unbiasedly and efficiently detect both homozygous and heterozygous INDELs, ranging from several base pairs to over thousands of base pairs, with accurate breakpoint and heterozygosity rate estimations
+
+
 ### raptr-sv
 
+Notes: sensitivity for tandem duplications
+
+Algorithm: discordant read-pair, split read, soft-clip, filter
+
+Description: combining their predictions to generate highly confident SV calls, which can be filtered at runtime for improved accuracy.
+
+
 ### speedseq
+
+Notes: assumes diploid. uses pedigree+ to call validation variants. discusses parameters. reports confidence score.
+
+Algorithm: meta. freebayes, lumpy, cnvnator, and custom caller svtyper. 
+
 
 [top](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/SV#structural-variant-callers)
 
 ### lumpy
 
+Notes: sensitive to low MAF. not great for small dels
+
+Validated vs: gasvpro, delly, pindel
+
+Used by: bcbio, metasv, biocondor
+
+Compared by: bcb8, bcb3
+
+Algorithm: merge read-pair, split read, read-depth in a breakpoint probability map. classify and cluster 
+
+Description: LUMPY integrates disparate signals by converting them to a common format in which the two predicted breakpoint intervals in the reference genome are represented as paired probability distributions.
+
+
 ### scalpel
+
+Notes: indel only. exome-capture data. de novo calls. slow, not for wgs. does indel normalization
+
+Validated vs: gatk hc, SOAPindel
+
+Used by: somaticseq, bcbio, biocondor
+
+Compared by: [Bcb8](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/Compared#bcb8)
+
+Algorithm: de bruijn graph traversal, local assembly with iterative k-mer k value reassessment to eliminate repeats. 
+
+Description: localized micro-assembly of specific regions of interest with the goal of detecting mutations with high accuracy and increased power. It is based on the de Bruijn graph assembly paradigm and implements an on-the-fly repeat composition analysis coupled with a self-tuning k-mer strategy
+
 
 ### gindel
 
+Notes: indels > 50bp only. efficient
+
+Validated vs: pindel, cleversv
+
+Algorithm: SVM on 7 features: discordant pair, split-read, read depth, concordant encompassing pair, single-end-mapped pair, partially mapped reads, fully-mapped spanning reads, 
+
+Description: An approach for calling genotypes of both insertions and deletions from sequence reads. GINDEL uses a machine learning approach which combines multiple features extracted from next generation sequencing data. It performs well for insertion genotyping on both simulated and real data. GINDEL can not only call genotypes of insertions and deletions (both short and long) for high and low coverage population sequence data, but also is more accurate and efficient than other approaches.
+
+
 ### gustaf
+
+Notes: small validation set. claims best for small SVs 30-100bp. small validation set. might work with FFPE
+
+Validated vs: delly, pindel
+
+Used by: biocondor
+
+Algorithm: local alignment between unmapped reads shows breakpoints
+
+Description: based on a generic multi-split alignment strategy that can identify SV breakpoints with base pair resolution.
+
 
 ### smufin
 
