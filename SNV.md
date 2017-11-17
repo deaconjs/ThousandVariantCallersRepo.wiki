@@ -59,7 +59,7 @@ Used by: GDC, SomaticSeq
 
 Algorithm: co-local realignment of paired normal/tumor reads, pre-filter, estimate allele equilibrium frequences and evolutionary disance with F81 Markov substitution model, weighs frequencies against sample-specific error model, requires higher stringency at dbSNP locations
 
-Notes: should give competitive performance on impure samples
+Notes: produces somatic calls. should give competitive performance on impure samples
 
 Description: Markov Substitution model for Evolution (MuSE), which models the evolution of the reference allele to the allelic composition of the tumor and normal tissue at each genomic locus. We further adopt a sample-specific error model to identify cutoffs, reflecting the variation in tumor heterogeneity among samples.
 
@@ -84,7 +84,7 @@ Description: estimates sample genotypes and genotype probabilities for possible 
 
 Validated vs: mutect/indellocator, varscan2, somaticsniper, jointsnvmix2, vardict
 
-Notes: calls SNV/indel. meta caller, AI consensus
+Notes: calls SNV/indel. produces somatic calls. meta caller, AI consensus
 
 Description: Collects up to 72 features per mutation by SAMtools, HaplotypeCaller, and five orthogonal variant callers. The Adaptive Boosting model constructs a decision tree classifier that yields P for each variant.
 
@@ -93,14 +93,14 @@ Description: Collects up to 72 features per mutation by SAMtools, HaplotypeCalle
 
 Validated vs: niks, bubbleparse, cortex
 
-Notes: Calls SNV/indel. De novo. Uses Cortex. Ranks predictions. Compute efficient.
+Notes: Calls SNV/indel. FastQ input. de novo calls. Uses Cortex. Ranks predictions. Compute efficient.
 
 Description:  designed to call isolated SNPs directly from sequenced reads, without a reference genome. ... DISCOSNP finds and ranks high quality isolated heterozygous or homozygous SNPs from any number of read sets, from 1 to n. It introduces new features to distinguish SNPs from sequencing errors or false positives due to approximate repeats. DISCOSNP can be used for finding high-quality isolated SNPs, either heterozygous, e.g. to build databases of high-quality markers within and across populations, or homozygous between individuals/strains, e.g. to create discriminant markers.
 
 
 ### 2kplus2
 
-Notes: detects SNV/SV. Reference free de novo de Bruijn graph, Cortex-based.
+Notes: detects SNV/SV. Cortex input. Reference free de novo de Bruijn graph. 
 
 Description: begins by producing a tree of kmers
 for an input read set picking a seed k-mer and assuming that it
@@ -124,6 +124,8 @@ an interactive visualization of the results
 
 ### multisnv
 
+Notes: somatic calls
+
 Validated vs: SomaticSniper, MuTect, UnifiedGenotyper and Platypus
 
 Algorithm: probabilistic, timepoint-pooling, multiple samples from same patient
@@ -135,12 +137,14 @@ Description: a somatic variant caller that extends pairwise analysis of tumour-n
 
 Validated vs: mutect, varscan2
 
-Notes: outputs SNV/indel. validation only mentions how many new variants were called by rarevator, not how many were missed
+Notes: outputs SNV/indel. filter only, GATK UG input. somatic calls. validation only mentions how many new variants were called by rarevator, not how many were missed
 
 Algorithm: Fisher exact test on conserved loci from hg19
 
 
 ### snv-ppilp
+
+Notes: Filter only, gatk ug vcf input.
 
 Algorithm: perfect phylogeny/integer linear programming
 
@@ -156,12 +160,12 @@ Validated vs: gatk ug/hc, samtools
 
 Used by: bcbio, bioconda
 
-Notes: [docs](http://www.well.ox.ac.uk/platypus-doc). calls SNV/SV/indel. haplotype-based. No dependencies, fast. Also see [Somatypus](https://github.com/baezortega/somatypus).
+Notes: [docs](http://www.well.ox.ac.uk/platypus-doc). calls SNV/SV/indel. somatic calls. haplotype-based. No dependencies, fast. Also see [Somatypus](https://github.com/baezortega/somatypus).
 
 
 ### baysic
 
-Notes: input is paired vcfs. 
+Notes: input is paired vcfs only. 
 
 Algorithm: meta, unsupervised bayesian consensus
 
@@ -172,7 +176,7 @@ Description: uses a Bayesian statistical method based on latent class analysis t
 
 Validated vs: VarScan 2, SomaticSniper, Strelka and MuTect
 
-Notes: SNV/indel. input is mpileups. 
+Notes: SNV/indel. pileups input. somatic calls
 
 Algorithm: bayesian model on haplotype inference
 
@@ -183,7 +187,7 @@ Description: two generative models under a Bayesian statistical framework: one r
 
 Validated vs: GeMS, freebayes, GATK HC, samtools
 
-Notes: SNV/indel. mpileups as input. confidence score ranks predictions, does not model aneuploidy
+Notes: SNV/indel. pileups input. confidence score ranks predictions, does not model aneuploidy
 
 Algorithm: reference-free probablistic model, generative probabilistic graphical model
 
@@ -192,7 +196,7 @@ Description: models the genotyping and SNP calling from the raw read sequences i
 
 ### variantmaster
 
-Notes: SNV/indel. 
+Notes: SNV/indel. somatic, do novo calls
 
 Algorithm: reference-free probiblistic model, inference through inheritance
 
@@ -207,14 +211,14 @@ Used by: GDC, SomaticSeq, bcbio, rave
 
 Algorithm: bayesian with variable allele fraction, filter variants appearing in normal pool unless they are known variants. paired but not joint calling. No confidence score.
 
-Notes: sensitive for low allelic frequency
+Notes: population-based calls. sensitive for low allelic frequency
 
 Description: Bayesian classifier designed to detect somatic mutations with very low allele-fractions, requiring only a few supporting reads, followed by a set of carefully tuned filters
 
 
 ### ebcall
 
-Notes: outputs SNV/indel. input is exome data. doesn't output vcfs, sensitive for low allelic frequency
+Notes: outputs SNV/indel. exome-only? population based calls. doesn't output vcfs. sensitive for low allelic frequency
 
 Validated vs: varscan 2, somatic sniper
 
@@ -227,6 +231,8 @@ Description: empirically estimating the distribution of sequencing errors by usi
 
 Validated vs: caveman, mutect, deepsnv
 
+Notes: population-based calls. for targeted sequencing.
+
 Algorithm: beta-binomial model for variant calling with multiple samples
 
 Description: exploits the power of a large sample set for precisely defining the local error rates and which uses prior information to call variants with high specificity and sensitivity.
@@ -238,7 +244,7 @@ Validated vs: varscan 2, somatic sniper, deepsnv, jointSNVmix 2
 
 Algorithm: Fisher's exact test with multiple testing correction
 
-Notes: employs a statistical model quite similar to that of Varscan 2, but in addition to this it performs a correction for multiple testing
+Notes: somatic calls. employs a statistical model quite similar to that of Varscan 2, but in addition to this it performs a correction for multiple testing
 
 Description: If the total number of reads displaying a non-reference allele in the two samples is greater than a minimum threshold nvar, a Fisher’s exact test is performed to test the null hypothesis that variant alleles are distributed randomly between the two samples 
 
@@ -247,7 +253,7 @@ Description: If the total number of reads displaying a non-reference allele in t
 
 Validated vs: cortex, samtools
 
-Notes: Outputs SNV/SV. Cortex-based
+Notes: Outputs SNV/SV. Cortex input
 
 Description: minimal error-cleaning routine, followed by a depth-first search in the graph to find bubbles. 
 
@@ -255,6 +261,8 @@ Description: minimal error-cleaning routine, followed by a depth-first search in
 
 
 ### cake
+
+Notes: somatic calls
 
 Validated vs: bambino, caveman, mpileup, varscan2
 
@@ -265,7 +273,7 @@ Description: integrates four publicly available somatic variant-calling algorith
 
 ### denovogear
 
-Notes: outputs SNV/indel. works with trios. 
+Notes: outputs SNV/indel. works with trios. do novo calls.
 
 Validated vs: gatk, polymutt, samtools
 
@@ -282,7 +290,7 @@ Validated vs: GATK, strelka
 
 Algorithm: heuristic; minimum of 3 reads, compare to in house database of variants
 
-Notes: fast, easy to run on a cluster
+Notes: somatic calls. fast, easy to run on a cluster
 
 Description: Classification into germline and somatic calls follows a number of simple rules that were designed to accommodate for the expected low mutant allele ratio in low purity tumors
 
@@ -296,7 +304,8 @@ Description: [See here](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3245950/). 
 
 ### seurat
 
-Notes: outputs SNV/indel/LOH/SV
+Notes: outputs SNV/indel/LOH/SV. somatic calls
+
 Validated vs: varscan 2, strelka, somatic sniper
 
 Description: calculates the joint posterior probability that a variant exists in the tumor sample and not in the normal sample. The resulting VCF file contains both SNVs and indels.
@@ -313,7 +322,7 @@ Description: SNPTools is organized by functionality into four modules ... EBD ca
 
 ### vcmm
 
-Notes: Detects SNV/indel/SV. Mpileups input. 
+Notes: Detects SNV/indel/SV. pileups input. 
 
 Validated vs: gatk, samtools
 
@@ -333,7 +342,7 @@ Description: A complete data analysis framework for overlapping pool designs, wi
 
 ### virmid
 
-Notes: measures purity. Exome only
+Notes: measures purity. Exome only. somatic calls
 
 Validated vs: jointSNVmix 2, strelka, varscan 2, 
 
@@ -344,7 +353,7 @@ Description: estimate α, the level of impurity, i.e. the admixture of stromal c
 
 ### varscan2
 
-Notes: Calls SNV/indel/CNV. Mpileups input. 
+Notes: Calls SNV/indel/CNV. Mpileups input. somatic calls.
 
 Validated vs: Somatic Sniper
 
@@ -366,7 +375,7 @@ Used in: SomaticSeq, rave
 
 Algorithm: bayesian joint genotype of the samples
 
-Notes: ranks the mutations. true joint calling
+Notes: somatic calls. ranks the mutations. true joint calling
 
 Description: probabilistic graphical model to analyse sequence data from tumour/normal pairs. allows statistical strength to be borrowed across the samples and therefore amplifies the statistical power to identify and distinguish both germline and somatic events in a unified probabilistic framework.
 
@@ -379,7 +388,7 @@ Used in: somaticseq, biocondor
 
 Algorithm: poisson binomial with bernoulli trials
 
-Notes: uses bonferoni correction, great for deep sequence <0.05 low allele frequency
+Notes: somatic calls. uses bonferoni correction, great for deep sequence <0.05 low allele frequency
 
 Description: models sequencing run-specific error rates to accurately call variants occurring in <0.05% of a population
 
@@ -392,7 +401,7 @@ Used in: SomaticSeq
 
 Algorithm: bayesian joint probability of normal and somatic, indel realign
 
-Notes: Outputs SNV/indel. works in presence of impurities, joint calling
+Notes: Outputs SNV/indel. somatic calls. works in presence of impurities, joint calling
 
 Description: Bayesian approach wherein the tumor and normal allele frequencies are treated as continuous values. Search for candidate indels, realign, produce somatic variant probabilities. Strelka uses allele frequencies rather than diploid genotypes
 
@@ -403,7 +412,7 @@ Validated vs: gatk ug, dindel, samtools mpileup
 
 Algorithm: logistic regression model includes reference/variant reads ratio for calling, and variety of features for filtering
 
-Notes: outputs SNV/indel. part of Genboree. fast. may be a windows app. works for SOLiD, Illumina, and Roche 454
+Notes: outputs SNV/indel. exome only? part of Genboree. fast. may be a windows app. works for SOLiD, Illumina, and Roche 454
 
 Description: Est. error as 11bp window rolling average. Filter variants on uni-directional reads.
 
@@ -426,7 +435,7 @@ Description: extend classical de Bruijn graphs37,38 by colouring the nodes and e
 
 ### deepsnv
 
-Notes: SNV/indel. for targeted sequencing. 
+Notes: SNV/indel. for targeted sequencing. population-based calls
 
 Validated vs: varscan 2, crisp, vipr
 
@@ -441,7 +450,7 @@ Description: Model for error distribution is based on the observation that seque
 
 ### gems
 
-Notes: pileups as input. 
+Notes: pileups input. 
 
 Validated vs: varscan2, snvmix2, freebayes, maq, samtools, gatk, atlas, soapsnp
 
@@ -463,6 +472,8 @@ Description: statistically estimate the haplotypes underlying the GWAS genotypes
 
 ### somatic_sniper
 
+Notes: somatic calls.
+
 Validated vs: snvmix 2
 
 Used by: GDC, SomaticSeq, rave, bioconda
@@ -477,7 +488,7 @@ Description: is like Mutect based on a Bayesian posterior possibility. Somatic S
 
 ### bambino
 
-Notes: outputs SNV/indel
+Notes: outputs SNV/indel. somatic calls
 
 Algorithm: basic. some filters
 
@@ -497,6 +508,8 @@ Description: generalize the Bayesian statistical method described by Marth to al
 
 ### mutationseq
 
+Notes: Somatic calls. Available at command line for JointSNVMix
+
 Validated vs: samtools, gatk ug
 
 Algorithm: classic machine learning for somatic calling
@@ -510,14 +523,14 @@ Validated vs: CRISP, samtools, gatk
 
 Algorithm: model minor alleles from pooled cancer/normal samples, using binomial dist
 
-Notes: fast, early paired model, reports p-val
+Notes: somatic calls. fast, early paired model, reports p-val
 
 Description: statistical tool SNVer for calling SNPs in analysis of pooled or individual NGS data. Different from the previous models employed by CRISP, it analyzes common and rare variants in one integrated model, which considers and models all relevant factors including variant distribution and sequencing errors simultaneously.
 
 
 ### syzygy
 
-Notes: mpileup inputs. 
+Notes: mpileup input. population-based calls.
 
 Algorithm: multinomial bayesian with filters
 
@@ -526,7 +539,7 @@ Description: empirical modeling of the sequencing error processes and filters to
 
 ### vipr
 
-Notes: mpileup input. outputs SNV/deletions. uses pooled samples
+Notes: mpileup input. outputs SNV/deletions. population-based calls. uses pooled samples
 
 Validated vs: crisp, poisson, varscan
 
