@@ -359,40 +359,187 @@ Description: heuristic pairwise comparisons of base calls and normalized sequenc
 
 ### jointsnvmix
 
+Validated vs: compared to identical but non-joint and joint with fisher's exact test
+
+Used in: SomaticSeq, rave
+
+Algorithm: bayesian joint genotype of the samples
+
+Notes: ranks the mutations. true joint calling
+
+Description: probabilistic graphical model to analyse sequence data from tumour/normal pairs. allows statistical strength to be borrowed across the samples and therefore amplifies the statistical power to identify and distinguish both germline and somatic events in a unified probabilistic framework.
+
+
 ### lofreq
+
+Validated vs: snver, breseq, samtools, some custom methods
+
+Used in: somaticseq, biocondor
+
+Algorithm: poisson binomial with bernoulli trials
+
+Notes: uses bonferoni correction, great for deep sequence <0.05 low allele frequency
+
+Description: models sequencing run-specific error rates to accurately call variants occurring in <0.05% of a population
+
 
 ### strelka
 
+Validated vs: varscan, samtools
+
+Used in: SomaticSeq
+
+Algorithm: bayesian joint probability of normal and somatic, indel realign
+
+Notes: works in presence of impurities, joint calling
+
+Description: Bayesian approach wherein the tumor and normal allele frequencies are treated as continuous values. Search for candidate indels, realign, produce somatic variant probabilities. Strelka uses allele frequencies rather than diploid genotypes
+
+
 ### atlas2
+
+Validated vs: gatk ug, dindel, samtools mpileup
+
+Algorithm: logistic regression model includes reference/variant reads ratio for calling, and variety of features for filtering
+
+Notes: part of Genboree. fast. may be a windows app. works for SOLiD, Illumina, and Roche 454
+
+Description: Est. error as 11bp window rolling average. Filter variants on uni-directional reads.
+
 
 ### conan-snv
 
+Notes: CNV-informed SNV. binomial mixture model, one per copy
+
+Description: integrates information about copy number state of different genomic segments into the inference of single nucleotide variants. CoNAn-SNV requires as input a pileup file (either Maq or Samtools format) and model parameters, as well as a file demarcating segmentation boundaries of copy number amplifications
+
+
 ### cortex
+
+Notes: Detects SNV or SV.
+
+Algorithm: reference-free de bruijn graph
+
+Description: extend classical de Bruijn graphs37,38 by colouring the nodes and edges in the graph by the samples in which they are observed. This approach accommodates information from multiple samples, including one or more reference sequences and known variants.
+
 
 ### deepsnv
 
+Notes: for targeted sequencing. 
+
+Validated vs: varscan 2, crisp, vipr
+
+Used by: Biocondor
+
+Algorithm: beta-binomial model, error model from population data
+
+Notes: uses population data, fast due to C implementation
+
+Description: Model for error distribution is based on the observation that sequencing artifacts are recurrent on specific loci. In a large cohort this allows to define a background error distribution on each locus, above which true variants can be called.
+
+
 ### gems
+
+Notes: pileups as input. 
+
+Validated vs: varscan2, snvmix2, freebayes, maq, samtools, gatk, atlas, soapsnp
+
+Algorithm: bayesian multinomial, base- and alignment-quality priors, Dixon's Q-test
+
+Notes: max of 2 alleles
+
+Description: statistical model accounts for enzymatic substitution sequencing errors, addresses the multiple testing problem 
+
 
 ### impute2
 
+Used by: biocondor
+
+Algorithm: haplotype imputation
+
+Description: statistically estimate the haplotypes underlying the GWAS genotypes (“pre-phasing”), then impute into these haplotypes as if they were correct
+
+
 ### somatic_sniper
+
+Validated vs: snvmix 2
+
+Used by: GDC, SomaticSeq, rave, bioconda
+
+Algorithm: basic joint probability bayesian genotyping
+
+Description: is like Mutect based on a Bayesian posterior possibility. Somatic Sniper reports a somatic score (SSC), a Phred-scaled probability between 0 and 255, that the tumor and normal genotypes are different
+
 
 [top](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/SNV#snp-variant-callers)
 
+
 ### bambino
+
+Algorithm: basic. some filters
+
+Description: Bambino's variant detector and assembly viewer are capable of pooling and analyzing data from multiple BAM files simultaneously.
+
 
 ### freebayes
 
+Used by: bcbio, biocondor
+
+Algorithm: haplotype-aware bayesian inference with  multiallelic loci and non-uniform copy number across the samples
+
+Description: generalize the Bayesian statistical method described by Marth to allow multiallelic loci and non-uniform copy number across the samples under consideration.
+
+
 ### mutationseq
+
+Validated vs: samtools, gatk ug
+
+Algorithm: classic machine learning for somatic calling
+
+Description: Comparison of four classic machine learning algorithms toward SNV calling 
+
 
 ### snver
 
+Validated vs: CRISP, samtools, gatk
+
+Algorithm: model minor alleles from pooled cancer/normal samples, using binomial dist
+
+Notes: fast, early paired model, reports p-val
+
+Description: statistical tool SNVer for calling SNPs in analysis of pooled or individual NGS data. Different from the previous models employed by CRISP, it analyzes common and rare variants in one integrated model, which considers and models all relevant factors including variant distribution and sequencing errors simultaneously.
+
+
 ### syzygy
+
+Notes: mpileup inputs. 
+
+Algorithm: multinomial bayesian with filters
+
+Description: empirical modeling of the sequencing error processes and filters to remove sites with strand inconsistency or clusters of variants suggestive of read misalignment
+
 
 ### vipr
 
+Notes: mpileup input, pooled samples
+
+Validated vs: crisp, poisson, varscan
+
+Description: vipR identifies sequence positions that exhibit significantly different minor allele frequencies in at least two DNA pools using the Skellam distribution.
+
+
 ### crisp
 
+Algorithm: Fisher's exact test
+
+Description: identify rare variants by comparing the distribution of allele counts across multiple DNA pools using contingency tables. To detect common variants, we utilize individual base-quality values to compute the probability of observing multiple non-reference base calls due to sequencing errors alone. Additionally, we incorporate information about the distribution of reads on the forward and reverse strands and the size of the pools to filter out false variants.
+
+
 ### indelocator
+
+Used by: SomaticSeq
+
+Notes: not published
+
 
 [top](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/SNV#snp-variant-callers)
