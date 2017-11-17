@@ -84,7 +84,7 @@ Description: obtains genome-wide local assembly of breakpoints from clusters of 
 
 ### vardict
 
-Notes: outputs SV/indel/SNV/LOH. Efficient with ultra deep seq. calls complex variants (same read, multiple vars). filters PCR artifacts. Estimates SV allele frequency. 
+Notes: outputs SV/indel/SNV/LOH. somatic caller. Efficient with ultra deep seq. calls complex variants (same read, multiple vars). filters PCR artifacts. Estimates SV allele frequency. 
 
 Validated vs: GATK UG/HC, Freebayes, varscan, pindel, scalpel, manta, lumpy
 
@@ -95,29 +95,28 @@ Compared by: [bcb8](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/
 Description: Calls SNV, MNV, InDels, complex and structural variants, performs local realignments on the fly. Performance scales linearly to sequencing depth. Performs amplicon aware variant calling for polymerase chain reaction (PCR)-based targeted sequencing often used in diagnostic settings. Is able to detect PCR artifacts. Detects differences in somatic and loss of heterozygosity variants between paired samples.
 
 
-
-
-
 ### gridss
-
-Author: GRIDSS is composed of an assembler that performs alignment-constrained whole genome breakend assembly using a novel positional de Bruijn graph algorithm and a probabilistic structural variant caller that combines assembly, split read, and read pair evidence in a unified variant scoring model. Our novel assembly approach identifies breakend contigs, that is, contigs assembled from a single side of a breakpoint. By incorporating positional information into the assembly graph GRIDSS performs whole genome assembly of all contigs, with no separation into windows or prior identification of candidate regions required.
 
 Used by: bcbio
 
-### sv-bay
-Author: we combine both PEM signatures and information about changes in DOC in regions flanking each candidate rearrangement. Our method takes into account GC-content and mappability. The use of a Bayesian framework based on both PEM and DOC information allows us to significantly decrease the level of false positive predictions while retaining high sensitivity. Additionally, SV-Bay infers 15 different types of structural variant from the detected novel genomic adjacencies
+Description: performs alignment-constrained whole genome breakend assembly using a novel positional de Bruijn graph algorithm and a probabilistic structural variant caller that combines assembly, split read, and read pair evidence in a unified variant scoring model. 
 
-Validated with: gasvpro, breakdancer, lumpy, delly
+
+### sv-bay
+
+Validated vs: gasvpro, breakdancer, lumpy, delly
 
 Notes: works with paired end or mate pair; analyzes tumor/normal pair concurrently
 
+Descripton: we combine both PEM signatures and information about changes in DOC in regions flanking each candidate rearrangement. Our method takes into account GC-content and mappability. The use of a Bayesian framework based on both PEM and DOC information allows us to significantly decrease the level of false positive predictions while retaining high sensitivity. Additionally, SV-Bay infers 15 different types of structural variant from the detected novel genomic adjacencies
+
 ### cosmos
 
-Author: compares the mapping read status of paired-end short reads in a tumor sample with a normal sample in an asymmetric manner: groups of discordant read pairs, which are indicative of SVs, are generated from the tumor sample, following which the groups are filtered against individual discordant read pairs, instead of the group equivalents, in the normal sample to eliminate false positives. Next, we introduce the concept of strand-specific read depth, which allows prioritization of candidate SVs more efficiently than the conventional strand-independent read depth. 
+Validated vs: Breakdancer, GasVPro, Delly, Lumpy
 
-Validated with: Breakdancer, GasVPro, Delly, Lumpy, first using synthetic SVs introduced to hg19 with simulated impurity levels, then using hypermutable mouse ESC model with gamma irradiation
+Notes: somatic caller. compares the statistics of the mapped read pairs in tumor samples with isogenic normal control samples in a distinct asymmetric manner
 
-Notes: compares the statistics of the mapped read pairs in tumor samples with isogenic normal control samples in a distinct asymmetric manner
+Description: compares the mapping read status of paired-end short reads in a tumor sample with a normal sample in an asymmetric manner: groups of discordant read pairs, which are indicative of SVs, are generated from the tumor sample, following which the groups are filtered against individual discordant read pairs, instead of the group equivalents, in the normal sample to eliminate false positives. Next, we introduce the concept of strand-specific read depth, which allows prioritization of candidate SVs more efficiently than the conventional strand-independent read depth. 
 
 ### svstat
 
