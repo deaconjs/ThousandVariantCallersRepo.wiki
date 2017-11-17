@@ -158,6 +158,8 @@ Description: a tool for refining GATK’s Unified Genotyper SNV calls for multip
 
 Validated vs: gatk ug/hc, samtools
 
+Compared in: [Bro5](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/Compared#bro5)
+
 Used by: bcbio, bioconda
 
 Notes: [docs](http://www.well.ox.ac.uk/platypus-doc). calls SNV/SV/indel. somatic calls. haplotype-based. No dependencies, fast. Also see [Somatypus](https://github.com/baezortega/somatypus).
@@ -208,6 +210,8 @@ Description: uses raw sequence data information available in BAM files (binary s
 Validated vs: somatic sniper, jointSNVmix, strelka
 
 Used by: GDC, SomaticSeq, bcbio, rave
+
+Compared in: [Den9](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/Compared#den9), [Wash7](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/Compared#wash7), [Bcb8](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/Compared#bcb8), [Barc2](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/Compared#barc2), [Van6](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/Compared#van6), [Gor4](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/Compared#gor4), [Swi9](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/Compared#swi9)
 
 Algorithm: bayesian with variable allele fraction, filter variants appearing in normal pool unless they are known variants. paired but not joint calling. No confidence score.
 
