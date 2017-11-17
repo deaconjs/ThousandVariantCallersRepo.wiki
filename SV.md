@@ -256,7 +256,7 @@ Validated vs: gasvpro, delly, pindel
 
 Used by: bcbio, metasv, biocondor
 
-Compared by: bcb8, bcb3
+Compared by: [bcb8](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/Compared#bcb8), [bcb3](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/Compared#bcb3)
 
 Algorithm: merge read-pair, split read, read-depth in a breakpoint probability map. classify and cluster 
 
@@ -409,7 +409,7 @@ Validated vs: pindel, breakdancer, gasv, hydra
 
 Used by: bcbio, metasv, biocondor
 
-Compared by: bcb8, cbc3
+Compared by: [bcb8](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/Compared#bcb8), [bcb3](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/Compared#bcb3)
 
 Algorithm: integrates short insert paired-ends and long-range mate-pairs to identify discordant pairs, then uses split-read alignments to identify breakpoints
 
