@@ -1,3 +1,5 @@
+Unsorted
+
 |caller|orig pub|caller class|input type|study|source|
 |------|--------|------------|----------|-----|------|
 |ioncopy|2016|cna|amplicon|https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4914355/|https://cran.r-project.org/web/packages/ioncopy/index.html|
@@ -33,3 +35,35 @@
 |novoSNP|2005|SNV||https://www.ncbi.nlm.nih.gov/pubmed/15741513/||
 |ssahaSNP|2001|SNV||https://www.ncbi.nlm.nih.gov/pubmed/11591649/||
 |polybayes|1999|SNV||https://www.ncbi.nlm.nih.gov/pubmed/10581034/||
+
+UNPUBLISHED
+
+|caller|orig pub|caller class|input type|study|source|
+|------|--------|------------|----------|-----|------|
+|caveman||||||
+|Sentieon (LLC)||||https://peerj.com/preprints/1672.pdf|http://www.sentieon.com/products.html|
+|gatk hc||||||
+|gatk uv||||||
+|samtools mpileup||||||
+|BREPA||SV|||https://bitbucket.org/xianfan/brepa|
+|snippy||||n/a|http://www.vicbioinformatics.com/software.snippy.shtml|
+|cna-seq||||||
+|copycat||||?|https://github.com/chrisamiller/copyCat|
+|bassovac|2011|||n/a|http://tvap.genome.wustl.edu/tools/bassovac/|
+|SoapSNV|2013|SNV/SV/indel|||http://soap.genomics.org.cn/SOAPsnv.html|
+|glfTools|2010|SNV||n/a|http://genome.sph.umich.edu/wiki/GlfSingle|
+|CNValidator|2012|CNV|||https://code.google.com/archive/p/cnvalidator/|
+|SeqCNVCBS|2012|CNV||?|http://www.mybiosoftware.com/seqcnvcbs-1-0-scan-statistics-cnv-detection-cbs.html|
+|BreakDown|2015|SV & VAF||https://scholarship.rice.edu/handle/1911/87870||
+|kissnp||||https://hal.inria.fr/inria-00514887/||
+|QuadGT|2013|SNV|exome bam trio (quad)|http://bmcbioinformatics.biomedcentral.com/articles/10.1186/1471-2105-14-S5-S3|http://www.iro.umontreal.ca/~csuros/quadgt/|
+|excaliburSMD|2014||||https://github.com/cribioinfo/ExScaliburSMD|
+|UPS-indel|2016|indel||http://ieeexplore.ieee.org/document/7802793/|https://sourceforge.net/projects/ups-indel/|
+|splazers available?|2012|indel||https://academic.oup.com/bioinformatics/article/28/5/619/248213/Detecting-genomic-indel-variants-with-exact|?|
+|sv-m structural variant machine|2012|indel|||https://www.bsse.ethz.ch/mlcb/research/bioinformatics-and-computational-biology/structural-variant-machine--sv-m-.html|
+|takeabreak|2014|inversion break points||http://link.springer.com/chapter/10.1007%2F978-3-319-07953-0_10|https://colibread.inria.fr/software/takeabreak/|
+|mogul|2012|||https://link.springer.com/chapter/10.1007/978-3-642-12683-3_23||
+|concod|2016|sv||http://ieeexplore.ieee.org/abstract/document/7822495/||
+|cnndel|2016|sv||http://ieeexplore.ieee.org/abstract/document/7822793/||
+|sprites|2016|sv||https://academic.oup.com/bioinformatics/article/32/12/1788/1743630/Sprites-detection-of-deletions-from-sequencing||
+|svmod|2016|sv||http://link.springer.com/article/10.1007/s00180-016-0674-2||
