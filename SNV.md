@@ -84,7 +84,7 @@ Description: estimates sample genotypes and genotype probabilities for possible 
 
 Validated vs: mutect/indellocator, varscan2, somaticsniper, jointsnvmix2, vardict
 
-Notes: meta caller, AI consensus
+Notes: calls SNV/indel. meta caller, AI consensus
 
 Description: Collects up to 72 features per mutation by SAMtools, HaplotypeCaller, and five orthogonal variant callers. The Adaptive Boosting model constructs a decision tree classifier that yields P for each variant.
 
@@ -93,7 +93,7 @@ Description: Collects up to 72 features per mutation by SAMtools, HaplotypeCalle
 
 Validated vs: niks, bubbleparse, cortex
 
-Notes: De novo. Uses Cortex. Ranks predictions. Compute efficient.
+Notes: Calls SNV/indel. De novo. Uses Cortex. Ranks predictions. Compute efficient.
 
 Description:  designed to call isolated SNPs directly from sequenced reads, without a reference genome. ... DISCOSNP finds and ranks high quality isolated heterozygous or homozygous SNPs from any number of read sets, from 1 to n. It introduces new features to distinguish SNPs from sequencing errors or false positives due to approximate repeats. DISCOSNP can be used for finding high-quality isolated SNPs, either heterozygous, e.g. to build databases of high-quality markers within and across populations, or homozygous between individuals/strains, e.g. to create discriminant markers.
 
