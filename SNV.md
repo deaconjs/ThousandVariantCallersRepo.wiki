@@ -52,6 +52,11 @@
 |[indelocator](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/SNV#indelocator)||CGA/Broad||[source](http://archive.broadinstitute.org/cancer/cga/indelocator)||
 
 ### muse
+Validated vs: mutect, sniper, strelka
+Used by: GDC, SomaticSeq
+Algorithm: co-local realignment of paired normal/tumor reads, pre-filter, estimate allele equilibrium frequences and evolutionary disance with F81 Markov substitution model, weighs frequencies against sample-specific error model, requires higher stringency at dbSNP locations
+Features: should give competitive performance on impure samples
+Description: Markov Substitution model for Evolution (MuSE), which models the evolution of the reference allele to the allelic composition of the tumor and normal tissue at each genomic locus. We further adopt a sample-specific error model to identify cutoffs, reflecting the variation in tumor heterogeneity among samples.
 
 ### sinvict 
 
