@@ -304,13 +304,48 @@ Description: based on a generic multi-split alignment strategy that can identify
 
 ### smufin
 
+Notes: produces SV and SNV calls. paired exome fastq input. somatic calls. parallelized
+
+Validated vs: mutect, breakdancer, pindel, delly, crest
+
+Algorithm: directly compares reads "quaternary sequence tree"
+
+Description: directly compares sequence reads from normal and tumor genomes to accurately identify and characterize a range of somatic sequence variation, from single-nucleotide variants (SNV) to large structural variants at base pair resolution.
+
+
 ### socrates
+
+Notes: somatic calls. needs parameterized. fast. split-read only algorithms are better for short read FFPE data. "On real tumour data without additional information, we find it impractical to run at its most sensitive settings, but it is easily tuned."
+
+Algorithm: re-aligns and clusters soft-clipped reads
+
+Description: uses split reads to find breakpoints. It is optimized to be fast and extremely sensitive.
+
 
 ### ulysses
 
+Notes: mate-pair only
+
+Description: assessing, in a principled manner, the statistical significance of each possible variant (duplications, deletions, translocations, insertions and inversions) against an explicit model for the generation of experimental noise.
+
+
 ### vivar
 
+Notes: needs a reference set for sequencing error model
+
+Description: facilitates the processing, analysis and visualization, of structural variation based on massive parallel sequencing data
+
+
 ### bellerophon
+
+Notes: detects interchromosomal translocations. really basic caller
+
+Validated vs: GASV, Breakdancer, SVDetect, and CREST
+
+Algorithm: discordant reads, soft-clipped
+
+Description: uses discordant read pairs and "soft-clipped" reads to predict the location of the precise breakpoints.  for each chimeric breakpoint, attempts to classify it as a participant in an unbalanced translocation, balanced translocation, or interchromosomal insertion.
+
 
 ### sv-m
 
@@ -320,60 +355,258 @@ Description: based on a generic multi-split alignment strategy that can identify
 
 ### isvp
 
+Notes: meta-caller. deletions only
+
+Validated vs: breakdancer, delly, pindell, haplotypecaller
+
+Algorithm: limit each method's calls to their optimal size ranges
+
+
+
 ### meerkat
+
+Notes: somatic calls. specific complex rearrangement events like dna repair pathways. 
+
+Algorithm: discordant read pair clustering with refinement
+
+Description: considers local clusters of discordant read pairs to recognize specific complex events. uses split, clipped, and multiple-aligned reads
+
 
 ### soapindel
 
+Notes: calls indels. similar sensitivity and specificity for small indels, higher sensitivity for large indels. might be slow. should call SNPs too. assigns confidence q-scores. weird validation looking at hg19 vs venter genome and chimpanzee vs hg19
+
+Validated vs: dindel, pindel, gatk
+
+Algorithm: identifies breakpoints from discordant reads, multi-path de bruijn graph assembly
+
+Description: assign all unmapped reads with a mapped partner to their expected genomic positions and then perform extensive de novo assembly on the regions with many unmapped reads to resolve homozygous, heterozygous, and complex indels by exhaustive traversal of the de Bruijn graph
+
+
 ### softsearch
+
+Notes: slow but high TP rate. works at low depth but needs parameters adjusted. Levenstein Distance "confidence scores"
+
+Validated vs: breakdancer, delly, crest, svseq
+
+Algorithm: soft-clipping heuristic, number of soft-clipped reads per position
+
+Description: Assuming soft clipping delineates the exact breakpoint position and direction, DRPs overlapping such soft-clipped areas should already contain the information about the type and size of SV, obviating the need for secondary alignments.
+
 
 ### tigra
 
+Notes: calls breakpoints. population calls locate common alleles. de novo? uses population data, low FDR
+
+Algorithm: iterative breakpoint collection, de bruijn graph, assembles the breakpoints
+
+
 ### delly
 
+Notes: calls SV and CNV. high sensitivity and specificity, lower sensitivity to small deletions
+
+Validated vs: pindel, breakdancer, gasv, hydra
+
+Used by: bcbio, metasv, biocondor
+
+Compared by: bcb8, cbc3
+
+Algorithm: integrates short insert paired-ends and long-range mate-pairs to identify discordant pairs, then uses split-read alignments to identify breakpoints
+
+Description: integrates short insert paired-ends, long-range matepairs and split-read alignments to accurately delineate genomic rearrangements
+
+
 ### cn.mops
+
+Notes: calls CNV (move to CNV). population-based calls. 
+
+Used by: biocondor
+
+Compared by: bcb3
+
+Description: decomposes variations in the depth of coverage across samples into integer copy numbers and noise by means of its mixture components and Poisson distributions
+
 
 ### cpgbattenberg
 
 ### breakpointer
 
+Notes: single-end read breakpoint locator
+
+Validated vs: pindel
+
+Description: By taking advantage of local non-uniform read distribution and misalignments created by SVs, Breakpointer scans the alignment of single-end reads to identify regions containing potential breakpoints.
+
+
 [top](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/SV#structural-variant-callers)
+
 
 ### clever
 
+Notes: better at 20-100bp size range
+
+Validated vs: gasv, variationhunter, breakdancer, hydra
+
+Used by: biocondor
+
+Algorithm: clustering on concordant pairs
+
+Description: enumerates all max-cliques and statistically evaluates them for their potential to reflect insertions or deletions.
+
+
 ### forestsv
+
+Algorithm: random forests
+
 
 ### gasvpro
 
+Notes: validates vs HuRef, NA18705, and NA12878, has ROC curves. models uncertainty in call/reference overlap for truth calls to be more precise 
+
+Validated vs: hydra, breakdancer, CNVer
+
+Algorithm: joint P on paired read and read depth
+
+Description: Combines read depth information along with discordant paired-read mappings into a single probabilistic model two common signals of structural variation.
+
+
 ### prism
+
+Description: uses a split-alignment approach informed by the mapping of paired-end reads, hence enabling breakpoint identification of multiple SV types, including arbitrary-sized inversions, deletions and tandem duplications
+
 
 ### splitread
 
+Notes: exome only. de novo calls. compares read depth between parents and child to identify de novo mutations
+
+Algorithm: discordant pairs clustering, map with mrsFast and hamming distance, call anomolous mappings, split unmapped reads, search.
+
+Description: searches for clusters of mate pairs where one end maps to the reference genome but the other end does not because it traverses a breakpoint creating a mapping inconsistency with respect to the reference sequence
+
+
 ### clipcrop
+
+Notes: not for somatic. doesn't recognize useful mutation types according to socrates authors
+
+Validated vs: breakdancer, cnvnator, pindel
+
+Description: A soft-clipped sequence is an unmatched fragment in a partially mapped read
+
 
 ### crest
 
+Notes: somatic calls. made for somatic comparisons, lower performance for small deletions
+
+Algorithm: single read soft clipping, classification
+
+Description: uses the soft-clipping reads to directly map the breakpoints of structural variations
+
+
 ### genomestrip
+
+Notes: calls SV/CNV. population-based calls. validated by 1kGP, "most sensitive and accurate". less sensitive to small SVs. 2.0 adds CNV detection
+
+Validated vs: spanner, pindel, breakdancer, pemer, cnvnator
+
+Algorithm: discordant read pair clustering, reassemble breakpoint-spanning reads by allele, read-depth for copy number estimate, align unmapped reads to breakpoint database
+
+Description: designed to find shared variation using data from multiple individuals. Genome STRiP looks both across and within a set of sequenced genomes to detect variation.
+
 
 ### ingap-sv
 
+Notes: good validation against 12878, differentiates homo- and hetero-zygous variants
+
+Validated vs: Breakdancer, variationhunter, spanner, PEMer, cortex, pindel
+
+Algorithm: paired-end mapping & depth of coverage
+
+
 ### hydra
+
+Notes: sanger split-read & illumina paired-end input. 
+
+Validated vs: None. 
+
+Algorithm: split-read + paired end
+
 
 [top](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/SV#structural-variant-callers)
 
 ### age
 
+Notes: improved alignment algorithm, but does not call variants. narrow scope validation, proof of theory. has been modified for metasv inclusion
+
+Used by: biocondor
+
+Algorithm: read-depth
+
+Description: AGE for Alignment with Gap Excision, finds the optimal solution by simultaneously aligning the 5′ and 3′ ends of two given sequences and introducing a ‘large-gap jump’ between the local end alignments to maximize the total alignment score. We also describe extensions allowing the application of AGE to tandem duplications, inversions and complex events involving two large gaps.
+
+
 ### slope
+
+Notes: basic simulated data
+
+Validated vs: pindel, breakdancer
+
+Description: detect sequence breakpoints from only one side of a split read, and therefore does not rely on the insert size for detection.
+
 
 ### svdetect
 
+Notes: paired-end/mate pairs input. 
+
+Validated vs: GasV
+
+Algorithm: discordant read pairs, adds mate-pairs, sliding window for clustering
+
+Description: anomalously mapped read pairs provided by current short read aligners to localize genomic rearrangements and classify them according to their type, e.g. large insertions– deletions, inversions, duplications and balanced or unbalanced interchromosomal translocations.
+
+
 ### svmerge
+
+Algorithm: meta-caller - BDMax, Pindel, SECluster, RetroSeq, RDXplorer
+
 
 ### pindel
 
+Notes: slow, high FP rate
+
+Used by: metasv, biocondor
+
+Algorithm: split-read clustering, pattern growth algorithm to search local space for unmapped (split) read
+
+Description: detect breakpoints of large deletions (1bp-10kbp) and medium sized insertions (1-20bp) from paired-end short reads
+
+
 ### breakdancer
+
+Notes: somatic calls. confidence scores, use Q>80
+
+Used by: metasv
+
+Validated vs: MoDIL, VariationHunter
+
+Algorithm: paired-end MAQ calls; classify, cluster, multi-nomial Poisson-based confidence score
+
+Descriptions:  predicts large and small 10-100bp indels, inversions and translocations
+
 
 ### breakseq
 
+Used by: metasv
+
+Algorithm: map reads to known breakpoints from a database
+
+Description: scanning the reads from short-read sequenced genomes against our breakpoint library to accurately identify previously overlooked SVs
+
+
 ### pemer
+
+Validated vs: PEM
+
+Algorithm: split-read clustering, merges clusters
+
 
 [top](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/SV#structural-variant-callers)
