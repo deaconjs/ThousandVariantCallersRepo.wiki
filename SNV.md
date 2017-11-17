@@ -161,21 +161,94 @@ Notes: [docs](http://www.well.ox.ac.uk/platypus-doc). calls SNV, SV, indel. hapl
 
 ### baysic
 
+Notes: input is paired vcfs. 
+
+Algorithm: meta, unsupervised bayesian consensus
+
+Description: uses a Bayesian statistical method based on latent class analysis to combine variant sets produced by different bioinformatic packages (e.g., GATK, FreeBayes, Samtools) into a high-confidence set of genome variants.
+
+
 ### hapmuc
+
+Validated vs: VarScan 2, SomaticSniper, Strelka and MuTect
+
+Notes: SNV/indel. input is mpileups. 
+
+Algorithm: bayesian model on haplotype inference
+
+Description: two generative models under a Bayesian statistical framework: one represents true somatic mutations and the other regards candidate somatic mutations as errors. In our generative models, we prepared four candidate haplotypes by combining a candidate mutation and a heterozygous germ line variant, if available. The alignment probabilities of the observed reads given each candidate haplotypewere then computed by using profile hidden Markov models. Next, we inferred the haplotype frequencies and calculated the marginal likelihoods by using a variational Bayesian algorithm. Finally, we derived a Bayes factor, which is the ratio of the marginal likelihoods of these two models, to evaluate the possibility of the presence of somatic mutations.
+
 
 ### snpest
 
+Validated vs: GeMS, freebayes, GATK HC, samtools
+
+Notes: SNV/indel. mpileups as input. confidence score ranks predictions, does not model aneuploidy
+
+Algorithm: reference-free probablistic model, generative probabilistic graphical model
+
+Description: models the genotyping and SNP calling from the raw read sequences in a fully probabilistic framework. The problem is described using a generative probabilistic graphical model
+
+
 ### variantmaster
+
+Notes: SNV/indel. 
+
+Algorithm: reference-free probiblistic model, inference through inheritance
+
+Description: uses raw sequence data information available in BAM files (binary sequence alignment/map format) in addition to the variants reported in the VCF files. BAM and VCF files can be generated using standard tools such as BWA, SAMtools, or GATK with default parameters. More specifically, for each variant in each affected individual, the algorithm estimates the strand bias and the probability that each family member is a carrier accounting for the respective fraction of supporting reads and the corresponding base call error rate
+
 
 ### mutect (1 & 2)
 
+Validated vs: somatic sniper, jointSNVmix, strelka
+
+Used by: GDC, SomaticSeq, bcbio, rave
+
+Algorithm: bayesian with variable allele fraction, filter variants appearing in normal pool unless they are known variants. paired but not joint calling. No confidence score.
+
+Notes: sensitive for low allelic frequency
+
+Description: Bayesian classifier designed to detect somatic mutations with very low allele-fractions, requiring only a few supporting reads, followed by a set of carefully tuned filters
+
+
 ### ebcall
+
+Notes: input is exome data. doesn't output vcfs, sensitive for low allelic frequency
+
+Validated vs: varscan 2, somatic sniper
+
+Algorithm: heuristic with beta-binomial error model from pooled normal bams, simply subtract germ line variants for somatic
+
+Description: empirically estimating the distribution of sequencing errors by using a set of non-paired normal samples. Using this approach, we can directly evaluate the discrepancy between the observed allele frequencies and the expected scope of sequencing errors
+
 
 ### shearwater
 
+Validated vs: caveman, mutect, deepsnv
+
+Algorithm: beta-binomial model for variant calling with multiple samples
+
+Description: exploits the power of a large sample set for precisely defining the local error rates and which uses prior information to call variants with high specificity and sensitivity.
+
+
 ### shimmer
 
+Validated vs: varscan 2, somatic sniper, deepsnv, jointSNVmix 2
+
+Algorithm: Fisher's exact test with multiple testing correction
+
+Notes: employs a statistical model quite similar to that of Varscan 2, but in addition to this it performs a correction for multiple testing
+
+Description: If the total number of reads displaying a non-reference allele in the two samples is greater than a minimum threshold nvar, a Fisher’s exact test is performed to test the null hypothesis that variant alleles are distributed randomly between the two samples 
+
+
 ### bubbleparse
+
+Validated vs: cortex, samtools
+
+Notes: Cortex-based
+
 
 [top](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/SNV#snp-variant-callers)
 
