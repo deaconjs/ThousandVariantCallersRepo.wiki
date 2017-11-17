@@ -1,4 +1,4 @@
-MSI CALLERS
+## MSI CALLERS
 
 |Caller|PubYear|Specialty|From|Study|Source|
 |------|-------|---------|----|-----|------|
@@ -10,9 +10,7 @@ MSI CALLERS
 |no name|2017|MSI classification|Harvard Medical School|[study](https://www.nature.com/articles/ncomms15180)|contact authors|
 
 
-
-
-Other Callers
+## Other Callers
 
 |caller|orig pub|caller class|input type|somatic/denovo|from|validated vs.|cited|used by|compared by|algorithm|features|description|installation|study|source|
 |------|--------|------------|----------|--------------|----|-------------|-----|-------|-----------|---------|--------|-----------|-----------|-----|------|
@@ -41,7 +39,7 @@ HySA (HybridAssemblySV)|2017|SV/indel|pacbio + illumina||||0||||||http://genome.
 |ForestDNM|2012|SNV/indel|vcf|denovo|||236||||de novo filter|||https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3712641/|http://sebatlab.ucsd.edu/index.php/software-data|
 |Var-MD (available?)|2012|SNV/indel|vcfs exome|denovo|NHGRI, Boerkoel|n/a|22|||variety of mendelian/quality filters|sorts variants by disease likelihood|||https://www.ncbi.nlm.nih.gov/pubmed/22290570|https://research.nhgri.nih.gov/software/Var-MD/|
 
-Unsorted Callers
+## Unsorted Callers
 
 |caller|orig pub|caller class|input type|study|source|
 |------|--------|------------|----------|-----|------|
@@ -79,7 +77,7 @@ Unsorted Callers
 |ssahaSNP|2001|SNV||https://www.ncbi.nlm.nih.gov/pubmed/11591649/||
 |polybayes|1999|SNV||https://www.ncbi.nlm.nih.gov/pubmed/10581034/||
 
-UNPUBLISHED CALLERS
+## UNPUBLISHED CALLERS
 
 |caller|orig pub|caller class|input type|study|source|
 |------|--------|------------|----------|-----|------|
