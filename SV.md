@@ -64,35 +64,38 @@
 
 ### svaba 
 
-Author:  perform local assembly to create consensus contigs from sequence reads with
+Notes: low memory, fast
+
+Description:  perform local assembly to create consensus contigs from sequence reads with
 divergence from the reference, and to apply this procedure to every region of the genome. The
 contigs are then compared to the reference to annotate the variants. By uniting the different
 classes of variant-supporting reads into a single framework, we further expect that this assemblyfirst
 approach would be effective for variants of all sizes and require few parameters
 
-Notes: low memory, fast
-
 ### valor
-
-Author:  (variation using long range information). Briefly, valor searches for both read pair and split clone sequence signatures using the mapping locations of long range sequencing reads, and requires split clones from different pools to cluster at the same putative inversion breakpoints. Ambiguity due to multiple possible pairings of split clones are resolved using an approximation algorithm for the maximal quasi clique problem.
 
 Notes: long range sequencing e.g. 10X Genomics linked-read sequencing, pooled clone sequencing
 
+Description:  (variation using long range information). Briefly, valor searches for both read pair and split clone sequence signatures using the mapping locations of long range sequencing reads, and requires split clones from different pools to cluster at the same putative inversion breakpoints. Ambiguity due to multiple possible pairings of split clones are resolved using an approximation algorithm for the maximal quasi clique problem.
+
 ### novobreak
 
-Author: obtains genome-wide local assembly of breakpoints from clusters of reads sharing a set of k-mers uniquely present in a subject genome but not in the reference genome or any control data. When applied to somatic breakpoint detection from matched tumor and normal tissue data, novoBreak first constructs a hash table from the tumor reads, containing all the k-mers, their host reads and frequencies in the set. Next, it filters out k-mers representing reference alleles or sequencing errors, and retains those representing variants or novel sequences not present in the reference genome. It then queries the normal reads and further classifies the k-mers into 1) germline k-mers, those present in both the tumor and the normal genome, and 2) somatic k-mers, those present in the tumor but not the normal genome. Then, novoBreak identifies clusters of read pairs spanning each somatic breakpoint, and assembles each cluster of reads into contigs. By comparing the resulting high-quality contigs with the reference, novoBreak identifies breakpoints and associated SVs. Finally, novoBreak quantifies the amount of the supporting evidences at each breakpoint and outputs a final report.
+Description: obtains genome-wide local assembly of breakpoints from clusters of reads sharing a set of k-mers uniquely present in a subject genome but not in the reference genome or any control data... constructs a hash table from the tumor reads, containing all the k-mers, their host reads and frequencies in the set. Next, it filters out k-mers representing reference alleles or sequencing errors, and retains those representing variants... classifies the k-mers into 1) germline k-mers, those present in both the tumor and the normal genome, and 2) somatic k-mers, those present in the tumor but not the normal genome. Then, novoBreak identifies clusters of read pairs spanning each somatic breakpoint, and assembles each cluster of reads into contigs. By comparing the resulting high-quality contigs with the reference, novoBreak identifies breakpoints and associated SVs. Finally, novoBreak quantifies the amount of the supporting evidences at each breakpoint and outputs a final report.
 
 ### vardict
 
-Author: "Calls SNV, MNV, InDels, complex and structural variants, performs local realignments on the fly. Performance scales linearly to sequencing depth. Performs amplicon aware variant calling for polymerase chain reaction (PCR)-based targeted sequencing often used in diagnostic settings. Is able to detect PCR artifacts. Detects differences in somatic and loss of heterozygosity variants between paired samples."
+Notes: outputs SV/indel/SNV/LOH. Efficient with ultra deep seq. calls complex variants (same read, multiple vars). filters PCR artifacts. Estimates SV allele frequency. 
 
-comments: Efficient with ultra deep seq. calls complex variants (same read, multiple vars). filters PCR artifacts. Estimates SV allele frequency. Large insertions not yet called. inter-chromosomal fusion not yet called. can perform amplicon-aware calling but for single samples only.
+Validated vs: GATK UG/HC, Freebayes, varscan, pindel, scalpel, manta, lumpy
 
-validated vs: GATK UG/HC, Freebayes, varscan, pindel, scalpel, manta, lumpy
+Used by: SomaticSeq, RAVE, bcbio
 
-used by: SomaticSeq, RAVE, bcbio
+Compared by: [bcb8](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/Compared#bcb8)
 
-benchmarked in: bcb8
+Description: Calls SNV, MNV, InDels, complex and structural variants, performs local realignments on the fly. Performance scales linearly to sequencing depth. Performs amplicon aware variant calling for polymerase chain reaction (PCR)-based targeted sequencing often used in diagnostic settings. Is able to detect PCR artifacts. Detects differences in somatic and loss of heterozygosity variants between paired samples.
+
+
+
 
 
 ### gridss
