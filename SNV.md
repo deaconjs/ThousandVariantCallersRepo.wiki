@@ -59,32 +59,105 @@ Used by: GDC, SomaticSeq
 
 Algorithm: co-local realignment of paired normal/tumor reads, pre-filter, estimate allele equilibrium frequences and evolutionary disance with F81 Markov substitution model, weighs frequencies against sample-specific error model, requires higher stringency at dbSNP locations
 
-Features: should give competitive performance on impure samples
+Notes: should give competitive performance on impure samples
 
 Description: Markov Substitution model for Evolution (MuSE), which models the evolution of the reference allele to the allelic composition of the tumor and normal tissue at each genomic locus. We further adopt a sample-specific error model to identify cutoffs, reflecting the variation in tumor heterogeneity among samples.
 
 
 ### sinvict 
 
+Validated vs: MuTect, VarScan2, Freebayes
+
+Notes: Captures very low allele frequences, to detect mutations in free floating tumor dna. Can do time-series analysis. No confidence score assigned.
+
+
 ### multigems
+
+Validated vs: freebayes, gatk, samtools, varscan
+
+Notes: assumes diploid. Multiple-sample version of GeMS. 
+
+Description: estimates sample genotypes and genotype probabilities for possible SNV sites. Unlike other popular multiple sample SNV callers, the MultiGeMS statistical model accounts for enzymatic substitution sequencing errors. Also, in consideration of the multiple testing problem associated with SNV calling, SNVs are called using a local false discovery rate (lFDR) estimator. Further, MultiGeMS utilizes high performance computing (HPC) techniques for computational efficiency and is robust to low-quality sequencing and alignment data.
+
 
 ### somaticseq
 
+Validated vs: mutect/indellocator, varscan2, somaticsniper, jointsnvmix2, vardict
+
+Notes: meta caller, AI consensus
+
+Description: Collects up to 72 features per mutation by SAMtools, HaplotypeCaller, and five orthogonal variant callers. The Adaptive Boosting model constructs a decision tree classifier that yields P for each variant.
+
+
 ### discosnp
+
+Validated vs: niks, bubbleparse, cortex
+
+Notes: De novo. Uses Cortex. Ranks predictions. Compute efficient.
+
+Description:  designed to call isolated SNPs directly from sequenced reads, without a reference genome. ... DISCOSNP finds and ranks high quality isolated heterozygous or homozygous SNPs from any number of read sets, from 1 to n. It introduces new features to distinguish SNPs from sequencing errors or false positives due to approximate repeats. DISCOSNP can be used for finding high-quality isolated SNPs, either heterozygous, e.g. to build databases of high-quality markers within and across populations, or homozygous between individuals/strains, e.g. to create discriminant markers.
+
 
 ### 2kplus2
 
+Notes: detects SNV/SV. Reference free de novo de Bruijn graph, Cortex-based.
+
+Description: begins by producing a tree of kmers
+for an input read set picking a seed k-mer and assuming that it
+lies on one path through a SNP and then looks for an opposite kmer,
+one substitution different, which would lie on another path
+through the bubble. If this can be found in the k-mer tree, then a recursive
+algorithm builds paths left and right of each k-mer until they
+join or no k-mer can be found. Further to graph structure, the attributes
+of the sample and sampled sequence reads can be used.
+
+
 ### exscalibur
+
+Notes: Reports the union of multiple pipelines
+
+Description: WES analysis pipelines for the detection of germline and somatic mutations,
+with the implementation of three aligners, six germline callers, and six somatic callers. It
+automates the full analysis workflow from raw sequencing reads to annotated variants and provides
+an interactive visualization of the results
+
 
 ### multisnv
 
+Validated vs: SomaticSniper, MuTect, UnifiedGenotyper and Platypus
+
+Algorithm: probabilistic, timepoint-pooling, multiple samples from same patient
+
+Description: a somatic variant caller that extends pairwise analysis of tumour-normal pairs to joint analysis of multiple samples from the same patient ... multiSNV calls somatic SNVs across all available same-patient samples without pooling reads. It is based on a Bayesian framework that captures the relatedness between samples by modelling the probability of a mutation in a given sample, conditioned on the somatic status of all other samples. 
+
+
 ### rarevator
+
+Validated vs: mutect, varscan2
+
+Algorithm: Fisher exact test on conserved loci from hg19
+
+Notes: validation only mentions how many new variants were called by rarevator, not how many were missed
+
 
 ### snv-ppilp
 
+Algorithm: perfect phylogeny/integer linear programming
+
+Description: a tool for refining GATK’s Unified Genotyper SNV calls for multiple samples. We assume these samples form a character-based phylogeny, the characters being the SNVs reported by GATK. As in Salari et al. (2013), we work with the perfect phylogeny model; however, we have a new problem formulation for fitting GATK’s calls to such a phylogeny, which we solve exactly using integer linear programming (ILP).
+
+
 [top](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/SNV#snp-variant-callers)
 
+
 ### platypus
+
+Validated vs: gatk ug/hc, samtools
+
+Used by: bcbio, bioconda
+
+Notes: [docs](http://www.well.ox.ac.uk/platypus-doc). calls SNV, SV, indel. haplotype-based. No dependencies, fast. Also see [Somatypus](https://github.com/baezortega/somatypus).
+
 
 ### baysic
 
