@@ -135,9 +135,9 @@ Description: a somatic variant caller that extends pairwise analysis of tumour-n
 
 Validated vs: mutect, varscan2
 
-Algorithm: Fisher exact test on conserved loci from hg19
+Notes: outputs SNV/indel. validation only mentions how many new variants were called by rarevator, not how many were missed
 
-Notes: validation only mentions how many new variants were called by rarevator, not how many were missed
+Algorithm: Fisher exact test on conserved loci from hg19
 
 
 ### snv-ppilp
@@ -156,7 +156,7 @@ Validated vs: gatk ug/hc, samtools
 
 Used by: bcbio, bioconda
 
-Notes: [docs](http://www.well.ox.ac.uk/platypus-doc). calls SNV, SV, indel. haplotype-based. No dependencies, fast. Also see [Somatypus](https://github.com/baezortega/somatypus).
+Notes: [docs](http://www.well.ox.ac.uk/platypus-doc). calls SNV/SV/indel. haplotype-based. No dependencies, fast. Also see [Somatypus](https://github.com/baezortega/somatypus).
 
 
 ### baysic
@@ -214,7 +214,7 @@ Description: Bayesian classifier designed to detect somatic mutations with very 
 
 ### ebcall
 
-Notes: input is exome data. doesn't output vcfs, sensitive for low allelic frequency
+Notes: outputs SNV/indel. input is exome data. doesn't output vcfs, sensitive for low allelic frequency
 
 Validated vs: varscan 2, somatic sniper
 
@@ -247,7 +247,7 @@ Description: If the total number of reads displaying a non-reference allele in t
 
 Validated vs: cortex, samtools
 
-Notes: Cortex-based
+Notes: Outputs SNV/SV. Cortex-based
 
 Description: minimal error-cleaning routine, followed by a depth-first search in the graph to find bubbles. 
 
@@ -265,7 +265,7 @@ Description: integrates four publicly available somatic variant-calling algorith
 
 ### denovogear
 
-Notes: works with trios. 
+Notes: outputs SNV/indel. works with trios. 
 
 Validated vs: gatk, polymutt, samtools
 
@@ -296,6 +296,7 @@ Description: [See here](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3245950/). 
 
 ### seurat
 
+Notes: outputs SNV/indel/LOH/SV
 Validated vs: varscan 2, strelka, somatic sniper
 
 Description: calculates the joint posterior probability that a variant exists in the tumor sample and not in the normal sample. The resulting VCF file contains both SNVs and indels.
@@ -312,7 +313,7 @@ Description: SNPTools is organized by functionality into four modules ... EBD ca
 
 ### vcmm
 
-Notes: Detects SNV, indel, SV. Mpileups input. 
+Notes: Detects SNV/indel/SV. Mpileups input. 
 
 Validated vs: gatk, samtools
 
@@ -391,7 +392,7 @@ Used in: SomaticSeq
 
 Algorithm: bayesian joint probability of normal and somatic, indel realign
 
-Notes: works in presence of impurities, joint calling
+Notes: Outputs SNV/indel. works in presence of impurities, joint calling
 
 Description: Bayesian approach wherein the tumor and normal allele frequencies are treated as continuous values. Search for candidate indels, realign, produce somatic variant probabilities. Strelka uses allele frequencies rather than diploid genotypes
 
@@ -402,7 +403,7 @@ Validated vs: gatk ug, dindel, samtools mpileup
 
 Algorithm: logistic regression model includes reference/variant reads ratio for calling, and variety of features for filtering
 
-Notes: part of Genboree. fast. may be a windows app. works for SOLiD, Illumina, and Roche 454
+Notes: outputs SNV/indel. part of Genboree. fast. may be a windows app. works for SOLiD, Illumina, and Roche 454
 
 Description: Est. error as 11bp window rolling average. Filter variants on uni-directional reads.
 
@@ -416,7 +417,7 @@ Description: integrates information about copy number state of different genomic
 
 ### cortex
 
-Notes: Detects SNV or SV.
+Notes: Detects SNV/SV.
 
 Algorithm: reference-free de bruijn graph
 
@@ -425,7 +426,7 @@ Description: extend classical de Bruijn graphs37,38 by colouring the nodes and e
 
 ### deepsnv
 
-Notes: for targeted sequencing. 
+Notes: SNV/indel. for targeted sequencing. 
 
 Validated vs: varscan 2, crisp, vipr
 
@@ -476,12 +477,16 @@ Description: is like Mutect based on a Bayesian posterior possibility. Somatic S
 
 ### bambino
 
+Notes: outputs SNV/indel
+
 Algorithm: basic. some filters
 
 Description: Bambino's variant detector and assembly viewer are capable of pooling and analyzing data from multiple BAM files simultaneously.
 
 
 ### freebayes
+
+Notes: outputs SNV/indel/MNPs
 
 Used by: bcbio, biocondor
 
@@ -521,7 +526,7 @@ Description: empirical modeling of the sequencing error processes and filters to
 
 ### vipr
 
-Notes: mpileup input, pooled samples
+Notes: mpileup input. outputs SNV/deletions. uses pooled samples
 
 Validated vs: crisp, poisson, varscan
 
@@ -529,6 +534,8 @@ Description: vipR identifies sequence positions that exhibit significantly diffe
 
 
 ### crisp
+
+Notes: outputs SNV/indel
 
 Algorithm: Fisher's exact test
 
