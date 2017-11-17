@@ -1,8 +1,8 @@
 ## SNP Variant Callers
 
-|caller|pubyear|from|study|source|
-|------|-------|----|-----|------|
-|[muse](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/SNV#muse)|2016|MD Anderson Cancer Center|[study](https://genomebiology.biomedcentral.com/articles/10.1186/s13059-016-1029-6)|[source](http://bioinformatics.mdanderson.org/main/MuSE)|
+|caller|pubyear|from|study|source|algorithm|
+|------|-------|----|-----|------|---------|
+|[muse](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/SNV#muse)|2016|MD Anderson Cancer Center|[study](https://genomebiology.biomedcentral.com/articles/10.1186/s13059-016-1029-6)|[source](http://bioinformatics.mdanderson.org/main/MuSE)|F81 Markov Substitution Model|
 |[sinvict](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/SNV#sinvict)|2016|Simon Frasiser University, Canada|[study](https://academic.oup.com/bioinformatics/article-abstract/33/1/26/2755714/SiNVICT-ultra-sensitive-detection-of-single)|[source](https://sfu-compbio.github.io/sinvict/)|
 |[multigems](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/SNV#multigems)|2016|University of California, Riverside|[study](https://academic.oup.com/bioinformatics/article/32/10/1486/1742567/MultiGeMS-detection-of-SNVs-from-multiple-samples)|[source](https://github.com/cui-lab/multigems)|
 |[somaticseq](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/SNV#somaticseq)|2015|Roche Bina|[study](http://genomebiology.biomedcentral.com/articles/10.1186/s13059-015-0758-2)|[source](http://bioinform.github.io/somaticseq/)|
