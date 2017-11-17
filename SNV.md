@@ -249,30 +249,113 @@ Validated vs: cortex, samtools
 
 Notes: Cortex-based
 
+Description: minimal error-cleaning routine, followed by a depth-first search in the graph to find bubbles. 
 
 [top](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/SNV#snp-variant-callers)
+
 
 ### cake
 
+Validated vs: bambino, caveman, mpileup, varscan2
+
+Algorithm: meta-caller - merge, consensus, filter. 
+
+Description: integrates four publicly available somatic variant-calling algorithms to identify single nucleotide variants, Bambino, CaVEMan, SAMtools mpileup, and VarScan 2 with extra filtering
+
+
 ### denovogear
+
+Notes: works with trios. 
+
+Validated vs: gatk, polymutt, samtools
+
+Used in: biocondor
+
+Algorithm: joint statistical analysis over multiple samples
+
+Description: model consists of individual genotype likelihoods, transmission probabilities, and priors on the probability of observing a polymorphism or a de novo mutation at any given site in the genome
+
 
 ### qsnp
 
+Validated vs: GATK, strelka
+
+Algorithm: heuristic; minimum of 3 reads, compare to in house database of variants
+
+Notes: fast, easy to run on a cluster
+
+Description: Classification into germline and somatic calls follows a number of simple rules that were designed to accommodate for the expected low mutant allele ratio in low purity tumors
+
+
 ### rvd
+
+Notes: MatLab. Detects very low frequency alleles
+
+Description: [See here](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3245950/). We use a multi-reference, indexed experimental design to minimize experimental variance and characterize a position-specific error distribution. We employ a rigorous statistical model to estimate the position-specific error rate distribution for reference sequences and thus the probability of a true mutation at each position in the sample. The statistical model provides a rigorous framework for hypothesis testing and estimation that minimizes false positives in variant calling.
+
 
 ### seurat
 
+Validated vs: varscan 2, strelka, somatic sniper
+
+Description: calculates the joint posterior probability that a variant exists in the tumor sample and not in the normal sample. The resulting VCF file contains both SNVs and indels.
+
+
 ### snptools
+
+Algorithm: haplotype imputation, effective base depth, binomial mixture modeling
+
+Notes: includes genotype liklihood estimation
+
+Description: SNPTools is organized by functionality into four modules ... EBD calculation: It summarizes mapping and base quality information to improve computational performance and reduce storage space.  SNP site discovery: The variance ratio statistic utilizes EBD information to provide high-quality SNP variant calls. ... GL estimation: BAM-specific parameter estimation allows this algorithm to overcome data heterogeneity due to platforms reference bias (from mapping or capture), and low-quality data. Genotype/haplotype imputation: A constrained Li-Stephens population haplotype sampling schema 
+
 
 ### vcmm
 
+Notes: Detects SNV, indel, SV. Mpileups input. 
+
+Validated vs: gatk, samtools
+
+Algorithm: multinomial bayesian from paper in notes & strand bias filter
+
+Description: The SNV calls were distinguished by the ratio of the probabilities that the minor allele at a nucleotide site is an error Perror and a major allele Pallele as described previously
+
+
 ### vip
+
+Validated vs: dna sudoku, overlap log
+
+Algorithm: overlapping pools
+
+Description: A complete data analysis framework for overlapping pool designs, with novelties in all three major steps: variant pool and variant locus identification, variant allele frequency estimation and variant sample decoding. VIP is very flexible and can be combined with any pool design approaches and sequence mapping/alignment tools.
+
 
 ### virmid
 
+Notes: measures purity. Exome only
+
+Validated vs: jointSNVmix 2, strelka, varscan 2, 
+
+Algorithm: Estimate purity, bayesian inference with estimated joint genotype probability matrix as the prior distribution
+
+Description: estimate α, the level of impurity, i.e. the admixture of stromal cells in the cancer sample. A maximum likelihood estimation method is used. Next, the most probable genotype is estimated in the somatic variant caller step, using a Bayesian algorithm.
+
+
 ### varscan2
 
+Notes: Calls SNV/indel/CNV. Mpileups input. 
+
+Validated vs: Somatic Sniper
+
+Used by: GDC, SomaticSeq, bcbio, rave, bioconda
+
+Algorithm: fisher's exact test, CBS alg for cnv, filters snps by heuristic criteria
+
+Description: heuristic pairwise comparisons of base calls and normalized sequence depths at each position. Variants are classified into germline, somatic, LOH and unknown
+
+
 [top](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/SNV#snp-variant-callers)
+
 
 ### jointsnvmix
 
