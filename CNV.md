@@ -272,57 +272,181 @@ Notes: uses WGS input.
 
 ### theta
 
+Notes: estimates purity & ploidy. somatic calls. estimates purplo, efficient
+
+Used by: biocondor
+
+Algorithm: maximum likelihood mixture decomposition problem
+
+Description: infers the most likely collection of genomes and their proportions in a sample, for the case where copy number aberrations distinguish subpopulations. THetA successfully estimates normal admixture and recovers clonal and subclonal copy number aberrations
+
+
 ### absolute
+
+Notes: estimates LOH. 
+
+Algorithm: estimates loss of heterozygosity
+
+Description: detect subclonal heterogeneity and somatic homozygosity, and it can calculate statistical sensitivity for detection of specific aberrations
+
 
 ### apolloh
 
-### cnanorm
+Notes: estimates LOH. somatic calls. 
+
+Algorithm: estimates loss of heterozygosity. 
+
+Description: a hidden Markov model (HMM) for predicting somatic loss of heterozygosity and allelic imbalance in whole tumour genome sequencing data.
+
 
 ### cnanorm
+
+Description: identify the multi-modality of the distribution of smoothed ratios. Then we use the estimates of the mean (modes) to identify underlying ploidy and the contamination level, and finally we perform the correction.
+
+
+### cnanorm
+
+Notes: somatic calls.
+
 
 ### cnvhitseq
 
+Description: jointly models evidence from RD, RPs and SRs at the population level. pool information across individual samples and reconcile copy number differences among data sources
+
+
 ### conifer
+
+Notes: exome only. population-based calls. 
+
+Description: this method can be used to reliably predict (94% overall precision) both de novo and inherited rare CNVs involving three or more consecutive exons
+
 
 ### contra
 
+Notes: exome only. 
+
+Algorithm: CBS algorithm
+
+Description: calls copy number gains and losses for each target region based on normalized depth of coverage. Our key strategies include the use of base-level log-ratios to remove GC-content bias, correction for an imbalanced library size effect on log-ratios, and the estimation of log-ratio variations via binning and interpolation
+
+
 ### erds
+
+Notes: available?
+
+Description: starts from read depth (RD) information, and integrates other information including paired end mapping (PEM) and soft-clip signature to call CNVS
+
 
 ### exomedepth
 
+Notes: exome only. de novo? mendelian
+
+Used by: biocondor
+
+Description: Calls copy number variants (CNVs) from targeted sequence data, typically exome sequencing experiments designed to identify the genetic basis of Mendelian disorders.
+
+
 ### magnolya
+
+Notes: reference-free. 
+
+Description: enables copy number variation (CNV) detections without using a reference genome. Magnolya directly compares two next-generation sequencing datasets.
+
 
 ### xhmm
 
+Notes: exome only. 
+
+Algorithm: PCA/HMM
+
+Description: uses principal component analysis (PCA) normalization and a hidden Markov model (HMM) to detect and genotype copy number variation (CNV) from normalized read-depth data from targeted sequencing experiments.
+
+
 ### bic-seq
+
+Notes: somatic
+
+Description: Combines normalization of the data at the nucleotide level and Bayesian information criterion-based segmentation to detect both somatic and germline copy number variations
+
 
 ### cmvnator
 
+Notes: no control req
+
+Used by: metasv
+
+Algorithm: read coverage
+
+Description: CNVnator is able to discover CNVs in a vast range of sizes, from a few hundred bases to megabases in length
+
+
 ### exomecnv
+
+Notes: exome only. 
+
+Description: a statistical method to detect CNV and LOH using depth-of-coverage and B-allele frequencies, from mapped short sequence reads
+
 
 ### exomecopy
 
+Notes: exome only. 
+
+Description: an HMM for predicting copy number state in exome and other targeted sequencing data using observed read counts and positional covariates
+
+
 ### jointslm
+
+Notes: population-based.
 
 ### readdepth
 
+Notes: no control req
+
 ### cnaseg
 
+Notes: somatic calls. 
+
+
 ### cnver
+
+Description: supplements the depth-of-coverage with paired-end mapping information, where mate pairs mapping discordantly to the reference serve to indicate the presence of variation.
+
 
 ### copyseq
 
 ### freec
 
+Notes: no control req
+
+Description: The tool deals with two frequent problems in the analysis of cancer deep-sequencing data: absence of control sample and possible polyploidy of cancer cells.
+
+
 ### novelseq
+
+Description: discover the content and location of long novel sequence insertions
+
 
 ### rsw-seq
 
+Notes: somatic calls. 
+
+
 ### cmds
+
+Description: correlation matrix diagonal segmentation (CMDS), identifies RCNAs based on a between-chromosomal-site correlation analysis.
 
 ### cnv-seq
 
+Notes: somatic calls
+
+
 ### rdxplorer
+
+Notes: no contol req
+
+Description: copy number variants (CNV) detection in whole human genome sequence data using read depth (RD) coverage. CNV detection is based on the Event-Wise Testing (EWT) algorithm
+
 
 ### segseq
 
+Notes: somatic calls
