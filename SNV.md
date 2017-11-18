@@ -404,7 +404,7 @@ Used in: somaticseq, biocondor
 
 Algorithm: poisson binomial with bernoulli trials
 
-Notes: somatic calls. uses bonferoni correction, great for deep sequence <0.05 low allele frequency
+Notes: somatic calls. uses bonferoni correction, tries for deep sequence <0.05 low allele frequency
 
 Description: models sequencing run-specific error rates to accurately call variants occurring in <0.05% of a population
 
