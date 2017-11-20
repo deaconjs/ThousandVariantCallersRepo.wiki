@@ -24,7 +24,8 @@ marginAlign|2015|SNV|nanopore||||149|||||||https://www.ncbi.nlm.nih.gov/pmc/arti
 |radia|2014|SNV/indel|rna & dna||||12|||||||http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0111516|https://github.com/aradenbaugh/radia/|
 |UNCeqR|2014|SNV/indel|rna & dna||||20|||||||https://academic.oup.com/nar/article/42/13/e107/1277201/Integrated-RNA-and-DNA-sequencing-improves|http://lbg.med.unc.edu/~mwilkers/unceqr_dist/|
 |pyroHMMvar|2013|SNV/indel|torrent/454||Tsinghua U, Beijing||6|||||||https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3888126/|https://github.com/homopolymer/PyroTools/|
-HySA (HybridAssemblySV)|2017|SV/indel|pacbio + illumina||||0||||||http://genome.cshlp.org/content/early/2017/01/19/gr.214767.116.abstract#corresp-1|https://bitbucket.org/xianfan/hybridassemblysv|
+|SMRT-SV|2016|SV|pacbio||||||||||||http://genome.cshlp.org/content/early/2017/03/31/gr.214007.116|https://github.com/EichlerLab/pacbio_variant_caller|
+|HySA|2017|SV/indel|pacbio + illumina||||0||||||http://genome.cshlp.org/content/early/2017/01/19/gr.214767.116.abstract#corresp-1|https://bitbucket.org/xianfan/hybridassemblysv|
 |Parliament|2015|SV|bio nano||Baylor, Gibbs||37|||BioNano assembly|Integrates Illumina, PacBio, BioNano reads|adds bio nano||https://www.ncbi.nlm.nih.gov/pubmed/25886820|https://sourceforge.net/projects/parliamentsv/|
 |Multibreak-SV|2014|SV|PacBio||Brown U, Raphael||15|||||https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4253835/|https://github.com/raphael-group/multibreak-sv|
 |PBHoney|2014|SV|PacBio||Baylor, Reid||16|||||http://bmcbioinformatics.biomedcentral.com/articles/10.1186/1471-2105-15-180|https://sourceforge.net/projects/pb-jelly/|
