@@ -6,6 +6,7 @@
 |[erds-pe](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/CNV#erds-pe)|2016|Harbin Institute of Technology, China|[study](https://www.computer.org/csdl/proceedings/bibm/2016/1611/00/07822508-abs.html)|[source](https://github.com/microtan0902/erds-pe)|
 |[ioncopy](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/CNV#ioncopy)|2016|Charité University Hospital, Berlin|[study](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4914355/)|[source](https://cran.r-project.org/web/packages/ioncopy/index.html)|
 |[popsv](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/CNV#popsv)|2016|McGill U Canada, Bourque lab|[study](http://biorxiv.org/content/early/2016/05/09/034165)|[source](https://github.com/jmonlong/PopSV/blob/master/5-FAQ.md)|
+|[srbreak](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/CNV#srbreak)|2016|University of Otego, New Zealand|[study](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5023681/)|[source](https://github.com/hoangtn/SRBreak)|
 |[triocnv](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/CNV#triocnv)|2016|Harbin Institute of Technology, China|[study](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4907378/)|[source](https://github.com/yongzhuang/TrioCNV)|
 |[as-genseng](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/CNV#as-genseng)|2015|UNC Chapel Hill|[study](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4538801/)|[source](https://sourceforge.net/projects/asgenseng/)|
 |[codex](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/CNV#codex)|2015|U Penn Philadelphia|[study](https://www.ncbi.nlm.nih.gov/pubmed/25618849)|[source](http://www.bioconductor.org/packages/devel/bioc/html/CODEX.html)|
@@ -101,6 +102,15 @@ Description: estimate a null distribution of copy numbers using outlier-robust s
 Notes: population-based calls. 
 
 Description: Population-based detection of structural variation from High-Throughput Sequencing
+
+
+### srbreak
+
+Algorithm: read-depth first for CNV-region detection, followed by split read analysis to locate breakpoints.
+
+Compared to: Pindel, DELLY, MATCHCLIP, SoftSearch, CNVnator
+
+Description: combines a read-depth-based approach and a split-read-based approach to identify breakpoints for different duplication/deletion events inside a large CNVR. The strength of this pipeline comes through its use of multiple samples in one CNV genotype group to identify common breakpoints for that group. It is able to use both single-end and paired-end reads from HTS data.
 
 
 ### triocnv
