@@ -44,6 +44,7 @@
 |[erds](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/CNV#erds)|2012|Duke University|[study](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3511991/)|N/A|
 |[exomedepth](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/CNV#exomedepth)|2012|U Cambridge, Negentsev|[study](http://bioinformatics.oxfordjournals.org/content/28/21/2747.long)|[source](https://cran.r-project.org/web/packages/ExomeDepth/index.html)|
 |[magnolya](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/CNV#magnolya)|2012|Netherlands Bioinformatics Centre|[study](https://www.ncbi.nlm.nih.gov/pubmed/23047563)|[source](https://sourceforge.net/projects/magnolya/)|
+|[seqcbs](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/CNV#seqcbs)|2012|[study](https://arxiv.org/abs/1206.6627)|[source](https://cran.r-project.org/web/packages/seqCBS/index.html)|
 |[xhmm](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/CNV#xhmm)|2012|Mt Sinai, Purcell|[study](http://www.cell.com/AJHG/abstract/S0002-9297%2812%2900417-X)|[source](http://atgu.mgh.harvard.edu/xhmm/index.shtml)|
 |[bic-seq](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/CNV#bic-seq)|2011|Harvard|[study](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3219132/)|[source](http://compbio.med.harvard.edu/Supplements/PNAS11.html)|
 |[cnvnator](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/CNV#cnvnator)|2011|Yale, Gerstein|[study](https://www.ncbi.nlm.nih.gov/pubmed/21324876)|[source](https://github.com/abyzovlab/CNVnator)|
@@ -383,6 +384,16 @@ Notes: reference-free.
 
 Description: enables copy number variation (CNV) detections without using a reference genome. Magnolya directly compares two next-generation sequencing datasets.
 
+
+### seqcbs
+
+Description: based on a simple and flexible inhomogeneous Poisson
+Process model for sequenced reads. We derive the score and generalized likelihood
+ratio statistics for this model to detect regions where the read intensity shifts
+in the target sample, as compared to a reference. We construct a modified Bayes
+information criterion (mBIC) to select the appropriate number of change points
+and propose Bayesian point-wise confidence intervals as a way to assess the confi-
+dence in the copy number estimates.
 
 ### xhmm
 
