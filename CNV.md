@@ -30,6 +30,7 @@
 |[cnvem](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/CNV#cnvem)|2013|UCLA|[study](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3590897/)|[source](http://genetics.cs.ucla.edu/cnvem/index.html)|
 |[excavator](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/CNV#excavator)|2013|U Florence|[study](https://genomebiology.biomedcentral.com/articles/10.1186/gb-2013-14-10-r120)|[source](https://sourceforge.net/projects/excavatortool/)|
 |[fishingcnv](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/CNV#fishingcnv)|2013|McGill U Canada, Majewski|[study](https://bioinformatics.oxfordjournals.org/content/29/11/1461)|[source](https://sourceforge.net/projects/fishingcnv/)|
+|[matchclip](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/CNV#matchclip)|2013|U Pennsylvania, Philadelphia|[study](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3744852/)|[source](https://github.com/yhwu/matchclips2)|
 |[oncosnpseq](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/CNV#oncosnpseq)|2013|Imperial College London|[study](https://academic.oup.com/bioinformatics/article/29/19/2482/187976)|[source](https://sites.google.com/site/oncosnpseq/)|
 |[patchwork](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/CNV#patchwork)|2013|Upsala University, Sweden|[study](https://www.ncbi.nlm.nih.gov/pubmed/23531354/)|[source](http://patchwork.r-forge.r-project.org/)|
 |[theta2](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/CNV#theta2)|2013|Brown, Raphael|[study](http://genomebiology.biomedcentral.com/articles/10.1186/gb-2013-14-7-r80)|[source](http://compbio.cs.brown.edu/software/)|
@@ -39,6 +40,7 @@
 |[cnvhitseq](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/CNV#ncvhitseq)|2012|Imperial College London|[study](https://genomebiology.biomedcentral.com/articles/10.1186/gb-2012-13-12-r120)|[source](https://sourceforge.net/projects/cnvhitseq/)|
 |[conifer](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/CNV#conifer)|2012|U Wash Seattle|[study](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3409265/)|[source](http://conifer.sourceforge.net/)|
 |[contra](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/CNV#contra)|2012|Peter MacCallum Cancer Centre|[study](https://www.ncbi.nlm.nih.gov/pubmed/22474122)|[source](https://sourceforge.net/projects/contra-cnv/)|
+|[cops](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/CNV#cops)|2012|Institute of Applied Bioinformatics, Bangalore India|[study](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0047812)|[source](https://github.com/binaypanda/COPS)|
 |[erds](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/CNV#erds)|2012|Duke University|[study](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3511991/)|N/A|
 |[exomedepth](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/CNV#exomedepth)|2012|U Cambridge, Negentsev|[study](http://bioinformatics.oxfordjournals.org/content/28/21/2747.long)|[source](https://cran.r-project.org/web/packages/ExomeDepth/index.html)|
 |[magnolya](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/CNV#magnolya)|2012|Netherlands Bioinformatics Centre|[study](https://www.ncbi.nlm.nih.gov/pubmed/23047563)|[source](https://sourceforge.net/projects/magnolya/)|
@@ -284,6 +286,10 @@ Description: combines a three-step normalization procedure with a novel heteroge
 
 Description: compares coverage depth in a test sample against a background distribution of control samples and uses principal component analysis to remove batch effects
 
+
+### matchclip
+
+Description: Our method searches for reads that potentially span the breakpoints of a CNV by screening CIGAR strings. If a long S part is at the 3′(right)-side, we can use its alignment to determine the 5′(left)-side of the breakpoint, and vice versa. Our method searches for two reads that span the same CNV with the long soft-clipped parts at the either end in order to locate both breakpoints of the CNV. To ensure the two reads indeed cover the same CNV, we require that they overlap in a certain orientation and their common string includes both of the soft-clipped parts.
 
 ### oncosnpseq
 
