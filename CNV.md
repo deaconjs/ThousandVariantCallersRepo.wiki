@@ -4,6 +4,7 @@
 |[clamms](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/CNV#clamms)|2016|Regeneron Genetics Center|[study](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4681995/)|[source](https://github.com/rgcgithub/clamms)|
 |[cnvkit](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/CNV#cnvkit)|2016|UCSF|[study](http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1004873)|[source](http://cnvkit.readthedocs.io/en/stable/index.html)|
 |[erds-pe](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/CNV#erds-pe)|2016|Harbin Institute of Technology, China|[study](https://www.computer.org/csdl/proceedings/bibm/2016/1611/00/07822508-abs.html)|[source](https://github.com/microtan0902/erds-pe)|
+|[ioncopy](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/CNV#ioncopy)|2016|Charité University Hospital, Berlin|https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4914355/|https://cran.r-project.org/web/packages/ioncopy/index.html|
 |[popsv](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/CNV#popsv)|2016|McGill U Canada, Bourque lab|[study](http://biorxiv.org/content/early/2016/05/09/034165)|[source](https://github.com/jmonlong/PopSV/blob/master/5-FAQ.md)|
 |[triocnv](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/CNV#triocnv)|2016|Harbin Institute of Technology, China|[study](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4907378/)|[source](https://github.com/yongzhuang/TrioCNV)|
 |[as-genseng](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/CNV#as-genseng)|2015|UNC Chapel Hill|[study](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4538801/)|[source](https://sourceforge.net/projects/asgenseng/)|
@@ -86,6 +87,14 @@ Description: CNV detection that takes advantage of both on– and off-target seq
 
 Algorithm: paired HMM
 
+
+### ioncopy
+
+Notes: for panel/amplicon, tumor population only; no normal controls used
+
+Algorithm: amplicon read depth population statistics calling from tumor-only cohort. 
+
+Description: estimate a null distribution of copy numbers using outlier-robust statistics and assess the significance of CNAs by comparison with this null distribution. In this way, p-values are obtained for each amplicon in each tumor that are subsequently corrected for multiple hypothesis testing. ... For all simulated situations, CN gains of 5 and more can be detected with high sensitivity and specificity. Detection of CN gains of 4 is feasible in some situations, for example when the number of genes under investigation is low.
 
 ### popsv
 
