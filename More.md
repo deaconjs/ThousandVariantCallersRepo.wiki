@@ -44,10 +44,6 @@ marginAlign|2015|SNV|nanopore||||149|||||||https://www.ncbi.nlm.nih.gov/pmc/arti
 
 |caller|orig pub|caller class|input type|study|source|
 |------|--------|------------|----------|-----|------|
-|ioncopy|2016|cna|amplicon|https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4914355/|https://cran.r-project.org/web/packages/ioncopy/index.html|
-|srbreak|2016|cna|read depth/split read|https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5023681/|https://github.com/hoangtn/SRBreak|
-|m-hmm|2016|cnv||http://onlinelibrary.wiley.com/doi/10.1111/anzs.12175/full||
-|NIKS|2013|SNV||https://www.ncbi.nlm.nih.gov/pubmed/23475072||
 |oncosnpseq|2013|CNV/LOH||https://www.ncbi.nlm.nih.gov/pubmed/23926227||
 |matchclip|2013|cnv||https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3744852/||
 |cops|2012|cnv||http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0047812||
@@ -61,6 +57,7 @@ marginAlign|2015|SNV|nanopore||||149|||||||https://www.ncbi.nlm.nih.gov/pmc/arti
 |Spanner|2011|SV||https://www.ncbi.nlm.nih.gov/pubmed/21293372||
 |SPLINTER|2010|SNV|SNPSeeker + indels|https://www.ncbi.nlm.nih.gov/pubmed/21041413/||
 |bam2mpg|2010|SNV||https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2945191/||
+|svmerge|2010|
 |snvmix|2010|SNV|early cancer-specific, with low purity expectations|https://academic.oup.com/bioinformatics/article/26/6/730/245170/SNVMix-predicting-single-nucleotide-variants-from||
 |cnD|2010|cnv||https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2820678/||
 |dna sudoku|2009|SNV|overlapping pooling design|https://www.ncbi.nlm.nih.gov/pubmed/19447965/||
