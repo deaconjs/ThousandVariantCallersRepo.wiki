@@ -44,10 +44,6 @@ marginAlign|2015|SNV|nanopore||||149|||||||https://www.ncbi.nlm.nih.gov/pmc/arti
 
 |caller|orig pub|caller class|input type|study|source|
 |------|--------|------------|----------|-----|------|
-|oncosnpseq|2013|CNV/LOH||https://www.ncbi.nlm.nih.gov/pubmed/23926227||
-|matchclip|2013|cnv||https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3744852/||
-|cops|2012|cnv||http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0047812||
-|seqcbs|2012|cnv||https://projecteuclid.org/euclid.aoas/1339419604||
 |hugeseq|2012|sv|simple meta|http://www.nature.com/nbt/journal/v30/n3/abs/nbt.2134.html||
 |svm2|2012|sv||https://academic.oup.com/nar/article/40/18/e145/2411257/SVM-2-an-improved-paired-end-based-tool-for-the||
 |kggseq|2012|SNV|mendelian|https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3326332/||
