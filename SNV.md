@@ -18,6 +18,7 @@
 |[snpest](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/SNV#snpest)|2014|U Copenhagen|[study](http://bmcresnotes.biomedcentral.com/articles/10.1186/1756-0500-7-698)|[source](https://github.com/slindgreen/SNPest)|reference-free, generative probabilistic|
 |[variantmaster](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/SNV#variantmaster)|2014|Geneva Medical School, Switzerland|[study](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3912425/)|[source](https://sourceforge.net/projects/variantmaster/)|reference-free, pedigree inference|
 |[mutect](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/SNV#mutect)|2013|Broad Getz|[study](https://www.ncbi.nlm.nih.gov/pubmed/23396013)|[source](https://github.com/broadinstitute/mutect)|Beta-binomial, Variable Allele Fraction, filter population SNPs|
+|[niks](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/SNV/niks)|2013|Max Planck Institute for Plant Breeding Research, Germany|[study](https://www.nature.com/articles/nbt.2515)|[source](https://sourceforge.net/projects/niks/)|
 |[ebcall](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/SNV#ebcall)|2013|Vanderbilt Zhao|[study](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3627598/)|[source](https://github.com/friend1ws/EBCall)|Heuristic, multiple feature|
 |[shearwater](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/SNV#shearwater)|2013|U Cambridge/Welcome Trust|[study](http://bioinformatics.oxfordjournals.org/content/early/2014/01/31/bioinformatics.btt750.full)|[source](https://bioconductor.org/packages/release/bioc/html/deepSNV.html)|Beta-binomial, DeepSNV with aggregate control counts|
 |[shimmer](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/SNV#shimmer)|2013|NHGRI Larsen|[study](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3673219/)|[source](https://github.com/nhansen/Shimmer)|Fisher's exact test, variant read count > N|
@@ -218,6 +219,15 @@ Algorithm: bayesian with variable allele fraction, filter variants appearing in 
 Notes: population-based calls. sensitive for low allelic frequency
 
 Description: Bayesian classifier designed to detect somatic mutations with very low allele-fractions, requiring only a few supporting reads, followed by a set of carefully tuned filters
+
+
+### niks
+
+Notes: Identifies mutagen-induced mutations in paired samples.
+
+Algorithm: reference free. map all reads to k-mers and count frequency changes between paired samples, reassemble
+
+Description: reference-free genome comparison based solely on the frequencies of short subsequences within whole-genome sequencing data. It is geared toward identifying mutagen-induced, small-scale, homozygous differences between two highly related genomes, independent of their inbred or outbred background, and provides a route to identification of mutations without requiring any prior information about reference sequences or genetic maps
 
 
 ### ebcall
