@@ -30,6 +30,7 @@
 |[cnvem](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/CNV#cnvem)|2013|UCLA|[study](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3590897/)|[source](http://genetics.cs.ucla.edu/cnvem/index.html)|
 |[excavator](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/CNV#excavator)|2013|U Florence|[study](https://genomebiology.biomedcentral.com/articles/10.1186/gb-2013-14-10-r120)|[source](https://sourceforge.net/projects/excavatortool/)|
 |[fishingcnv](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/CNV#fishingcnv)|2013|McGill U Canada, Majewski|[study](https://bioinformatics.oxfordjournals.org/content/29/11/1461)|[source](https://sourceforge.net/projects/fishingcnv/)|
+|[oncosnpseq](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/CNV#oncosnpseq)|2013|CNV|Imperial College London|[study](https://academic.oup.com/bioinformatics/article/29/19/2482/187976)|[source](https://sites.google.com/site/oncosnpseq/)|
 |[patchwork](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/CNV#patchwork)|2013|Upsala University, Sweden|[study](https://www.ncbi.nlm.nih.gov/pubmed/23531354/)|[source](http://patchwork.r-forge.r-project.org/)|
 |[theta2](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/CNV#theta2)|2013|Brown, Raphael|[study](http://genomebiology.biomedcentral.com/articles/10.1186/gb-2013-14-7-r80)|[source](http://compbio.cs.brown.edu/software/)|
 |[absolute](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/CNV#absolute)|2012|Broad, Getz|[study](http://www.nature.com/nbt/journal/v30/n5/full/nbt.2203.html)|[source](http://archive.broadinstitute.org/cancer/cga/absolute)|
@@ -282,6 +283,11 @@ Description: combines a three-step normalization procedure with a novel heteroge
 ### fishingcnv
 
 Description: compares coverage depth in a test sample against a background distribution of control samples and uses principal component analysis to remove batch effects
+
+
+### oncosnpseq
+
+Algorithm: mixed Binomial model for multiple tumor genotypes contaminated with normal cells, HMM resolves most likely set of mixtures.
 
 
 ### patchwork
