@@ -46,6 +46,7 @@
 |[clever](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/SV#clever)|2012|Life Sciences Group, Amsterdam|[study](http://bioinformatics.oxfordjournals.org/content/28/22/2875.long)|[source](http://www.mybiosoftware.com/clever-2-0rc1-clique-enumerating-variant-finder.html)|discordant reads, cluster on concordant pairs|
 |[forestsv](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/SV#forestsv)|2012|University of California San Diego, Sebat lab|[study](https://www.ncbi.nlm.nih.gov/pubmed/22751202)|[source](http://sebatlab.ucsd.edu/index.php/software-data)|
 |[gasvpro](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/SV#gasvpro)|2012|Brown U|[study](http://genomebiology.biomedcentral.com/articles/10.1186/gb-2012-13-3-r22)|[source](https://code.google.com/archive/p/gasv/)|
+|[hugeseq](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/SV#hugeseq)|2012|Stanford University|[study](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4720384/)|[source](https://github.com/StanfordBioinformatics/HugeSeq)|
 |[prism](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/SV#prism)|2012|U Toronto,|[study](http://bioinformatics.oxfordjournals.org/content/28/20/2576)|[source](http://compbio.cs.toronto.edu/prism/)|
 |[splitread](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/SV#splitread)|2012|Howard Hughs Medical Institute|[study](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3269549/)|[source](http://splitread.sourceforge.net/)|split-read start, hamming distance, de novo via read depth|
 |[clipcrop](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/SV#clipcrop)|2011|U Tokyo|[study](http://bmcbioinformatics.biomedcentral.com/articles/10.1186/1471-2105-12-S14-S7)|[source](https://github.com/shinout/clipcrop)|
@@ -468,6 +469,13 @@ Validated vs: hydra, breakdancer, CNVer
 Algorithm: joint P on paired read and read depth
 
 Description: Combines read depth information along with discordant paired-read mappings into a single probabilistic model two common signals of structural variation.
+
+
+### hugeseq
+
+Notes: SNP/SV/CNV caller. "whole pipeline" includes PCR artifact removal, GATK realignment, variant calling, functional annotation with Annovar.
+
+Algorithm: SNPs with UnifiedGenotyper and SAMtools, indels with Dindel, CNV/SV with BreakDancer, Pindel, CNVnator, BreakSeq. basic vote 2+ gives "high confidence"
 
 
 ### prism
