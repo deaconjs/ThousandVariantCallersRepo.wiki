@@ -39,15 +39,13 @@ marginAlign|2015|SNV|nanopore||||149|||||||https://www.ncbi.nlm.nih.gov/pmc/arti
 |FamSeq|2012|SNV/indel|vcf |denovo|U Texas MD Anderson Cancer Center|gatk, samtools mpileup both unfiltered|24|||Bayesian network/markov chain-monte carlo||||http://www.pnas.org/content/110/10/3985.long|http://odin.mdacc.tmc.edu/~wwang7/FamSeqIndex.html|
 |ForestDNM|2012|SNV/indel|vcf|denovo|||236||||de novo filter|||https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3712641/|http://sebatlab.ucsd.edu/index.php/software-data|
 |Var-MD (available?)|2012|SNV/indel|vcfs exome|denovo|NHGRI, Boerkoel|n/a|22|||variety of mendelian/quality filters|sorts variants by disease likelihood|||https://www.ncbi.nlm.nih.gov/pubmed/22290570|https://research.nhgri.nih.gov/software/Var-MD/|
+|kggseq|2012|SNV|mendelian filter/annotation engine|https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3326332/||
 
 ## Unsorted Callers
 
 |caller|orig pub|caller class|input type|study|source|
 |------|--------|------------|----------|-----|------|
-|hugeseq|2012|sv|simple meta|http://www.nature.com/nbt/journal/v30/n3/abs/nbt.2134.html||
-|svm2|2012|sv||https://academic.oup.com/nar/article/40/18/e145/2411257/SVM-2-an-improved-paired-end-based-tool-for-the||
-|kggseq|2012|SNV|mendelian|https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3326332/||
-|dindel avail?|2011|indels|Sanger, slow|http://europepmc.org/abstract/MED/20980555||
+|dindel|2011|indels|Sanger, slow|http://europepmc.org/abstract/MED/20980555|N/A|
 |piCALL|2011|indel|scripps, exon|https://www.ncbi.nlm.nih.gov/pubmed/21653520||
 |svseq 1 & 2|2011|SV|split-read|https://www.ncbi.nlm.nih.gov/pubmed/21994222||
 |Spanner|2011|SV||https://www.ncbi.nlm.nih.gov/pubmed/21293372||
