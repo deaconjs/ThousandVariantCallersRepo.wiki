@@ -68,6 +68,9 @@
 
 Notes: low memory, fast
 
+Algorithm: identifies clipped, discordant, and unmapped reads, split pairs, and reads with
+deletions or insertions in the CIGAR string. Discordant reads are re-aligned, filtered, and clustered. Split read partners are identified and reads are pooled. Then realign grouped reads into contigs with specialized SGA assembler, align these contigs to reference with bwa-mem. Re-align all constituent reads to the contig or to reference keeping reads that match contig better. 
+
 Description:  perform local assembly to create consensus contigs from sequence reads with
 divergence from the reference, and to apply this procedure to every region of the genome. The
 contigs are then compared to the reference to annotate the variants. By uniting the different
