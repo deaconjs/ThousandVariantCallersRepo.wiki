@@ -3,7 +3,7 @@
 
 |Caller|Year|From|Study|Source|Algorithm|
 |------|----|----|-----|------|---------|
-|[svaba](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/SV#svaba)|2017|Broad Institute|[study](http://biorxiv.org/content/early/2017/02/01/105080)|[source](https://github.com/walaj/svaba)|
+|[svaba](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/SV#svaba)|2017|Broad Institute|[study](http://biorxiv.org/content/early/2017/02/01/105080)|[source](https://github.com/walaj/svaba)|Discordant reads, classify, follow split reads to pool reads, assemble contigs|
 |[valor](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/SV#valor)|2017|Bilkent University|[study](https://bmcgenomics.biomedcentral.com/articles/10.1186/s12864-016-3444-1)|[source](https://github.com/BilkentCompGen/Valor)|
 |[novobreak](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/SV#novobreak)|2017|University of Texas Maryland Anderson Cancer Center|[study](http://www.nature.com/nmeth/journal/v14/n1/full/nmeth.4084.html)|[source](https://github.com/abjonnes/novoBreak)|
 |[vardict](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/SV#vardict)|2016|Astra Zeneca|[study](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4914105/)|[source](https://github.com/AstraZeneca-NGS/VarDict)|split-read start, paired end, soft clipping, explicit alignment|
