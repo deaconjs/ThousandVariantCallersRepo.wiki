@@ -22,6 +22,7 @@
 |[indelminer](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/SV#indelminer)|2015|Penn State U|[study](http://bmcbioinformatics.biomedcentral.com/articles/10.1186/s12859-015-0483-6)|[source](https://github.com/aakrosh/indelMINER)|split-read start, paired end, soft clipping, explicit alignment (indel)|
 |[breakseek](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/SV#breakseek)|2015|Chinese Academy of Sciences|[study](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4538813/)|[source](https://sourceforge.net/projects/breakseek/)|soft-clipping, paired-end classification, sophisticated probabilistic scoring for indels|
 |[raptr-sv](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/SV#raptr-sv)|2015|USDA|[study](https://academic.oup.com/bioinformatics/article/31/13/2084/195773/RAPTR-SV-a-hybrid-method-for-the-detection-of)|[source](https://github.com/njdbickhart/RAPTR-SV)|split-read start, paired end, soft clipping|
+|[scanindel](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/SV#scanindel)|2015|University of Minnesota|[study](https://genomemedicine.biomedcentral.com/articles/10.1186/s13073-015-0251-2)|[source](https://github.com/cauyrd/ScanIndel)|soft-clipping, binomial distribution for breakpoints, assembly/mapping, freeBayes|
 |[speedseq](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/SV#speedseq)|2015|WashU St Louis, Hall|[study](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4589466/)|[source](https://github.com/hall-lab/speedseq)|
 |[lumpy](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/SV#lumpy)|2014|U Virginia|[study](https://genomebiology.biomedcentral.com/articles/10.1186/gb-2014-15-6-r84)|[source](https://github.com/arq5x/lumpy-sv)|breakpoint probability map, read-pair, split read, read-depth|
 |[scalpel](https://github.com/deaconjs/ThousandVariantCallersRepo/wiki/SV#scalpel)|2014|Cold Spring Harbor, Simons Center for Quantitative Biology|[study](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4180789/)|[source](http://scalpel.sourceforge.net/)|de bruijn graph, iterative k-mer adjustment|
@@ -242,6 +243,13 @@ Notes: sensitivity for tandem duplications
 Algorithm: discordant read-pair, split read, soft-clip, filter
 
 Description: combining their predictions to generate highly confident SV calls, which can be filtered at runtime for improved accuracy.
+
+
+### scanindel
+
+Algorithm: Identify quality soft-clipped reads, cluster and use binomial distribution to identify breakpoints, remap these breakpoint contigs and unmapped reads to reference with BLAT, reassemble breakpoint contigs de novo with inchworm/Trinity and map with BLAT, both remapped and reassembled paths produce BAM files freeBayes calls indels on.
+
+Description:  integrates multiple signals from all three sources (gapped alignment, split reads and de novo assembly) allows for more sensitive indel discovery than methods examining merely one or two signals. Our framework scans the initial mapping file from a gapped NGS aligner and refines the alignment of the soft-clipped reads meeting tiered criteria. Next, de novo assembly is performed for the selected soft-clipped reads and unmapped reads. Subsequent to the re-alignment and assembly, we have applied a Bayesian haplotype-based variant caller to detect indels. 
 
 
 ### speedseq
