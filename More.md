@@ -16,7 +16,7 @@
 |------|--------|------------|----------|--------------|----|-------------|-----|-------|-----------|---------|--------|-----------|-----------|-----|------|
 |msisensor|2014|MSI instability||somatic|||15|||||||https://academic.oup.com/bioinformatics/article/30/7/1015/236553/MSIsensor-microsatellite-instability-detection|https://github.com/ding-lab/msisensor|
 |hipSTR|2016|STR|||polymut||0|||haplotype|STR|||http://www.biorxiv.org/content/early/2016/09/27/077727|https://hipstr-tool.github.io/HipSTR/|
-|otg-snpcaller (available?)|2014||torrent||||8|||||||http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0097507|available?|
+|otg-snpcaller|2014||torrent||||8|||||||http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0097507|available?|
 R453Plus1toolbox|2011||454||||18|||||||https://academic.oup.com/bioinformatics/article/27/8/1162/228803/R453Plus1Toolbox-an-R-Bioconductor-package-for|http://www.bioconductor.org/packages/2.10/bioc/html/R453Plus1Toolbox.html|
 |eSNV-Detect|2014|eSNV|rna-only||||9|||||||https://academic.oup.com/nar/article/42/22/e172/2410988/The-eSNV-detect-a-computational-system-to-identify|http://bioinformaticstools.mayo.edu/research/esnv-detect/|
 |graphmap|2016|SNV|nanopore||||8|||||||http://www.nature.com/articles/ncomms11307|https://github.com/benedictpaten/marginAlign/blob/master/src/margin/marginCaller.py|
@@ -34,13 +34,13 @@ marginAlign|2015|SNV|nanopore||||149|||||||https://www.ncbi.nlm.nih.gov/pmc/arti
 |MindTheGap|2014|insertions|c elegans||||19|||||||https://academic.oup.com/bioinformatics/article/30/24/3451/2422179/MindTheGap-integrated-detection-and-assembly-of|http://gatb.inria.fr/software/mind-the-gap/|
 |Factera|2015|SV|||Stanford, Alizadeh||11|||fusion detection. soft-clip, kmer|trained on real tumor data|Fusion And Chromosomal Translocation Enumeration and Recovery Algorithm||https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4296148/|https://factera.stanford.edu/|
 |denovolyzer|2015|SNV/indel|vcf|de novo|||12||||de novo filter|||https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4606471/||
-|Triodenovo (former polymutt)|2015|SNV|vcfs|germ|Vanderbilt, Li|denovogear|8|||bayesian with flexible post hoc priors|works well for low coverage|||https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4410659/|http://genome.sph.umich.edu/wiki/Triodenovo#Download|
+|Triodenovo (polymutt)|2015|SNV|vcfs|germ|Vanderbilt, Li|denovogear|8|||bayesian with flexible post hoc priors|works well for low coverage|||https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4410659/|http://genome.sph.umich.edu/wiki/Triodenovo#Download|
 |MendelScan|2014|SNV/indel|vcfs exome|germ|U Texas|Inginuity Variant Analysis (Qiagen)|21||||exome|||https://www.ncbi.nlm.nih.gov/pubmed/24560519|https://github.com/genome/mendelscan|
 |trioCaller|2013|SNV|vcfs|denovo|||34|||HMM||||https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3530674/|http://genome.sph.umich.edu/wiki/TrioCaller|
 |FamSeq|2012|SNV/indel|vcf |denovo|U Texas MD Anderson Cancer Center|gatk, samtools mpileup both unfiltered|24|||Bayesian network/markov chain-monte carlo||||http://www.pnas.org/content/110/10/3985.long|http://odin.mdacc.tmc.edu/~wwang7/FamSeqIndex.html|
 |ForestDNM|2012|SNV/indel|vcf|denovo|||236||||de novo filter|||https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3712641/|http://sebatlab.ucsd.edu/index.php/software-data|
-|Var-MD (available?)|2012|SNV/indel|vcfs exome|denovo|NHGRI, Boerkoel|n/a|22|||variety of mendelian/quality filters|sorts variants by disease likelihood|||https://www.ncbi.nlm.nih.gov/pubmed/22290570|https://research.nhgri.nih.gov/software/Var-MD/|
-|kggseq|2012|SNV|mendelian filter/annotation engine|https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3326332/||
+|Var-MD|2012|SNV/indel|vcfs exome|denovo|NHGRI, Boerkoel|n/a|22|||variety of mendelian/quality filters|sorts variants by disease likelihood|||https://www.ncbi.nlm.nih.gov/pubmed/22290570|https://research.nhgri.nih.gov/software/Var-MD/|
+|kggseq|2012|SNV|mendel filter|https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3326332/||
 
 ## Unsorted Callers
 
