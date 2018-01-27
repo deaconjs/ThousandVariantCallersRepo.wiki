@@ -23,7 +23,8 @@ R453Plus1toolbox|2011||454||||18|||||||https://academic.oup.com/bioinformatics/a
 marginAlign|2015|SNV|nanopore||||149|||||||https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4907500/|https://github.com/benedictpaten/marginAlign|
 |radia|2014|SNV/indel|rna & dna||||12|||||||http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0111516|https://github.com/aradenbaugh/radia/|
 |UNCeqR|2014|SNV/indel|rna & dna||||20|||||||https://academic.oup.com/nar/article/42/13/e107/1277201/Integrated-RNA-and-DNA-sequencing-improves|http://lbg.med.unc.edu/~mwilkers/unceqr_dist/|
-|pyroHMMvar|2013|SNV/indel|torrent/454||Tsinghua U, Beijing||6|||||||https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3888126/|https://github.com/homopolymer/PyroTools/|
+|pyroHMMvar|2013|indel|torrent/454||Tsinghua U, Beijing||6|||||||https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3888126/|https://github.com/homopolymer/PyroTools/|
+|pyroHMMsnp|2013|SNV|torrent/454||Tsinghua U, Beijing||17|||||||https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3711422/|https://github.com/homopolymer/PyroTools/|
 |SMRT-SV|2016|SV|pacbio||||||||||||http://genome.cshlp.org/content/early/2017/03/31/gr.214007.116|https://github.com/EichlerLab/pacbio_variant_caller|
 |HySA|2017|SV/indel|pacbio + illumina||||0||||||http://genome.cshlp.org/content/early/2017/01/19/gr.214767.116.abstract#corresp-1|https://bitbucket.org/xianfan/hybridassemblysv|
 |Parliament|2015|SV|bio nano||Baylor, Gibbs||37|||BioNano assembly|Integrates Illumina, PacBio, BioNano reads|adds bio nano||https://www.ncbi.nlm.nih.gov/pubmed/25886820|https://sourceforge.net/projects/parliamentsv/|
