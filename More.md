@@ -12,7 +12,7 @@
 
 ## Other Devices & de novo Filters
 
-|caller|orig pub|caller class|input type|somatic/denovo|from|validated vs.|cited|used by|compared by|algorithm|features|description|installation|study|source|
+|caller|orig pub|caller class|input type|class|from|validated vs.|cited|used by|compared by|algorithm|features|description|installation|study|source|
 |------|--------|------------|----------|--------------|----|-------------|-----|-------|-----------|---------|--------|-----------|-----------|-----|------|
 |msisensor|2014|MSI instability||somatic|||15|||||||https://academic.oup.com/bioinformatics/article/30/7/1015/236553/MSIsensor-microsatellite-instability-detection|https://github.com/ding-lab/msisensor|
 |hipSTR|2016|STR|||polymut||0|||haplotype|STR|||http://www.biorxiv.org/content/early/2016/09/27/077727|https://hipstr-tool.github.io/HipSTR/|
