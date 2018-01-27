@@ -40,7 +40,7 @@ marginAlign|2015|SNV|nanopore||||149|||||||https://www.ncbi.nlm.nih.gov/pmc/arti
 |FamSeq|2012|SNV/indel|vcf |denovo|U Texas MD Anderson Cancer Center|gatk, samtools mpileup both unfiltered|24|||Bayesian network/markov chain-monte carlo||||http://www.pnas.org/content/110/10/3985.long|http://odin.mdacc.tmc.edu/~wwang7/FamSeqIndex.html|
 |ForestDNM|2012|SNV/indel|vcf|denovo|||236||||de novo filter|||https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3712641/|http://sebatlab.ucsd.edu/index.php/software-data|
 |Var-MD|2012|SNV/indel|vcfs exome|denovo|NHGRI, Boerkoel|n/a|22|||variety of mendelian/quality filters|sorts variants by disease likelihood|||https://www.ncbi.nlm.nih.gov/pubmed/22290570|https://research.nhgri.nih.gov/software/Var-MD/|
-|kggseq|2012|SNV|mendel filter|https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3326332/||
+|kggseq|2012|SNV|mendel filter||||||||||https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3326332/||
 
 ## Unsorted Callers
 
