@@ -12,25 +12,25 @@
 
 ## STR
 |caller|orig pub|class|study|source|
-|------|--------|------------|----------|--------------|----|-------------|-----|-------|-----------|---------|--------|-----------|-----------|-----|------|
+|------|--------|-----|-----|------|
 |hipSTR|2016|STR|[study](http://www.biorxiv.org/content/early/2016/09/27/077727)|[source](https://hipstr-tool.github.io/HipSTR/)|
 
 
 ## Ion Torrent/454
 
-|caller|orig pub|class|input|type|from|validated vs.|cited|used by|compared by|algorithm|features|description|installation|study|source|
-|------|--------|------------|----------|--------------|----|-------------|-----|-------|-----------|---------|--------|-----------|-----------|-----|------|
-|otg-snpcaller|2014||torrent||||8|||||||http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0097507|available?|
-R453Plus1toolbox|2011||454||||18|||||||https://academic.oup.com/bioinformatics/article/27/8/1162/228803/R453Plus1Toolbox-an-R-Bioconductor-package-for|http://www.bioconductor.org/packages/2.10/bioc/html/R453Plus1Toolbox.html|
-|pyroHMMsnp|2013|SNV|torrent/454||Tsinghua U, Beijing||17|||||||https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3711422/|https://github.com/homopolymer/PyroTools/|
-|pyroHMMvar|2013|indel|torrent/454||Tsinghua U, Beijing||6|||||||https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3888126/|https://github.com/homopolymer/PyroTools/|
+|caller|orig pub|class|input|study|source|
+|------|--------|-----|-----|-----|------|
+|otg-snpcaller|2014|SNV|torrent|[study](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0097507)|available?|
+R453Plus1toolbox|2011|SNV|454|[study](https://academic.oup.com/bioinformatics/article/27/8/1162/228803/R453Plus1Toolbox-an-R-Bioconductor-package-for)|[source](http://www.bioconductor.org/packages/2.10/bioc/html/R453Plus1Toolbox.html)|
+|pyroHMMsnp|2013|SNV|torrent/454|[study](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3711422/)|[source](https://github.com/homopolymer/PyroTools/)|
+|pyroHMMvar|2013|indel|torrent/454|[study](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3888126/)|[source](https://github.com/homopolymer/PyroTools/)|
 
 
 ## Nanopore
-|caller|orig pub|class|input|type|from|validated vs.|cited|used by|compared by|algorithm|features|description|installation|study|source|
-|------|--------|------------|----------|--------------|----|-------------|-----|-------|-----------|---------|--------|-----------|-----------|-----|------|
-|graphmap|2016|SNV|nanopore||||8|||||||http://www.nature.com/articles/ncomms11307|https://github.com/benedictpaten/marginAlign/blob/master/src/margin/marginCaller.py|
-marginAlign|2015|SNV|nanopore||||149|||||||https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4907500/|https://github.com/benedictpaten/marginAlign|
+|caller|orig pub|class|input|study|source|
+|------|--------|-----|-----|-----|------|
+|graphmap|2016|SNV|nanopore|[study](http://www.nature.com/articles/ncomms11307)|[source](https://github.com/benedictpaten/marginAlign/blob/master/src/margin/marginCaller.py)|
+marginAlign|2015|SNV|nanopore|[study](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4907500/)| [source](https://github.com/benedictpaten/marginAlign)|
 
 
 ## PacBio
