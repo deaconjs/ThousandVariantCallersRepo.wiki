@@ -10,7 +10,7 @@
 |no name|2017|MSI classification|Harvard Medical School|[study](https://www.nature.com/articles/ncomms15180)|contact authors|
 
 
-## STR
+## STR Callers
 |caller|orig pub|class|study|source|
 |------|--------|-----|-----|------|
 |hipSTR|2016|STR|[study](http://www.biorxiv.org/content/early/2016/09/27/077727)|[source](https://hipstr-tool.github.io/HipSTR/)|
@@ -36,14 +36,14 @@ marginAlign|2015|SNV|nanopore|[study](https://www.ncbi.nlm.nih.gov/pmc/articles/
 ## PacBio
 |caller|orig pub|class|input|type|from|validated vs.|cited|used by|compared by|algorithm|features|description|installation|study|source|
 |------|--------|------------|----------|--------------|----|-------------|-----|-------|-----------|---------|--------|-----------|-----------|-----|------|
-|SMRT-SV|2016|SV|pacbio||||||||||||http://genome.cshlp.org/content/early/2017/03/31/gr.214007.116|https://github.com/EichlerLab/pacbio_variant_caller|
-|HySA|2017|SV/indel|pacbio + illumina||||0||||||http://genome.cshlp.org/content/early/2017/01/19/gr.214767.116.abstract#corresp-1|https://bitbucket.org/xianfan/hybridassemblysv|
-|Multibreak-SV|2014|SV|PacBio||Brown U, Raphael||15|||||https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4253835/|https://github.com/raphael-group/multibreak-sv|
-|PBHoney|2014|SV|PacBio||Baylor, Reid||16|||||http://bmcbioinformatics.biomedcentral.com/articles/10.1186/1471-2105-15-180|https://sourceforge.net/projects/pb-jelly/|
+|SMRT-SV|2016|SV|pacbio|[study](http://genome.cshlp.org/content/early/2017/03/31/gr.214007.116)|[source](https://github.com/EichlerLab/pacbio_variant_caller)|
+|HySA|2017|SV/indel|pacbio+illumina|[study](http://genome.cshlp.org/content/early/2017/01/19/gr.214767.116.abstract#corresp-1)|[source](https://bitbucket.org/xianfan/hybridassemblysv)|
+|Multibreak-SV|2014|SV|PacBio|[study](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4253835/)|[source](https://github.com/raphael-group/multibreak-sv)|
+|PBHoney|2014|SV|PacBio|[study](http://bmcbioinformatics.biomedcentral.com/articles/10.1186/1471-2105-15-180)|[source](https://sourceforge.net/projects/pb-jelly/)|
 
 
 ## Bio Nano
-|caller|orig pub|class|input|type|from|validated vs.|cited|used by|compared by|algorithm|features|description|installation|study|source|
+|caller|orig pub|class|input|study|source|
 |------|--------|------------|----------|--------------|----|-------------|-----|-------|-----------|---------|--------|-----------|-----------|-----|------|
 |Parliament|2015|SV|bio nano|Illumina/PacBio/BioNano|[study](https://www.ncbi.nlm.nih.gov/pubmed/25886820)|[source](https://sourceforge.net/projects/parliamentsv/)|
 
@@ -51,10 +51,10 @@ marginAlign|2015|SNV|nanopore|[study](https://www.ncbi.nlm.nih.gov/pmc/articles/
 ## RNA
 |caller|orig pub|class|input|type|from|validated vs.|cited|used by|compared by|algorithm|features|description|installation|study|source|
 |------|--------|------------|----------|--------------|----|-------------|-----|-------|-----------|---------|--------|-----------|-----------|-----|------|
-|eSNV-Detect|2014|eSNV|rna-only||||9|||||||https://academic.oup.com/nar/article/42/22/e172/2410988/The-eSNV-detect-a-computational-system-to-identify|http://bioinformaticstools.mayo.edu/research/esnv-detect/|
-|radia|2014|SNV/indel|rna & dna||||12|||||||http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0111516|https://github.com/aradenbaugh/radia/|
-|UNCeqR|2014|SNV/indel|rna & dna||||20|||||||https://academic.oup.com/nar/article/42/13/e107/1277201/Integrated-RNA-and-DNA-sequencing-improves|http://lbg.med.unc.edu/~mwilkers/unceqr_dist/|
-|BreakTrans|2013|SV|wgs/rna-seq|somatic|Wash U St Louis, Ding||10|||limits breakpoint graph to transcribed regions|adds RNA-seq data|systematically maps predicted gene fusions to structural rearrangements||https://genomebiology.biomedcentral.com/articles/10.1186/gb-2013-14-8-r87|http://bioinformatics.mdanderson.org/main/BreakTrans|
+|eSNV-Detect|2014|eSNV|rna|[study](https://academic.oup.com/nar/article/42/22/e172/2410988/The-eSNV-detect-a-computational-system-to-identify)|[source](http://bioinformaticstools.mayo.edu/research/esnv-detect/)|
+|radia|2014|SNV/indel|rna+dna|[study](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0111516)|[source](https://github.com/aradenbaugh/radia/)|
+|UNCeqR|2014|SNV/indel|rna+dna|[study](https://academic.oup.com/nar/article/42/13/e107/1277201/Integrated-RNA-and-DNA-sequencing-improves)|[source](http://lbg.med.unc.edu/~mwilkers/unceqr_dist/)|
+|BreakTrans|2013|SV|wgs+rna|[study](https://genomebiology.biomedcentral.com/articles/10.1186/gb-2013-14-8-r87)|[source](http://bioinformatics.mdanderson.org/main/BreakTrans)|
 
 
 ## de novo Filters
