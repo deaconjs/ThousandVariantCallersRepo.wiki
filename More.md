@@ -11,7 +11,7 @@
 
 
 ## STR
-|caller|orig pub|class|input|type|from|validated vs.|cited|used by|compared by|algorithm|features|description|installation|study|source|
+|caller|orig pub|class|study|source|
 |------|--------|------------|----------|--------------|----|-------------|-----|-------|-----------|---------|--------|-----------|-----------|-----|------|
 |hipSTR|2016|STR|[study](http://www.biorxiv.org/content/early/2016/09/27/077727)|[source](https://hipstr-tool.github.io/HipSTR/)|
 
