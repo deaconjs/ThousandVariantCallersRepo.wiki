@@ -43,7 +43,9 @@ marginAlign|2015|SNV|nanopore|[study](https://www.ncbi.nlm.nih.gov/pmc/articles/
 
 
 ## Bio Nano
-|Parliament|2015|SV|bio nano||Baylor, Gibbs||37|||BioNano assembly|Integrates Illumina, PacBio, BioNano reads|adds bio nano||https://www.ncbi.nlm.nih.gov/pubmed/25886820|https://sourceforge.net/projects/parliamentsv/|
+|caller|orig pub|class|input|type|from|validated vs.|cited|used by|compared by|algorithm|features|description|installation|study|source|
+|------|--------|------------|----------|--------------|----|-------------|-----|-------|-----------|---------|--------|-----------|-----------|-----|------|
+|Parliament|2015|SV|bio nano|Illumina/PacBio/BioNano|[study](https://www.ncbi.nlm.nih.gov/pubmed/25886820)|[source](https://sourceforge.net/projects/parliamentsv/)|
 
 
 ## RNA
@@ -55,7 +57,7 @@ marginAlign|2015|SNV|nanopore|[study](https://www.ncbi.nlm.nih.gov/pmc/articles/
 |BreakTrans|2013|SV|wgs/rna-seq|somatic|Wash U St Louis, Ding||10|||limits breakpoint graph to transcribed regions|adds RNA-seq data|systematically maps predicted gene fusions to structural rearrangements||https://genomebiology.biomedcentral.com/articles/10.1186/gb-2013-14-8-r87|http://bioinformatics.mdanderson.org/main/BreakTrans|
 
 
-## Other Devices & de novo Filters
+## de novo Filters
 
 |caller|orig pub|class|input|type|from|validated vs.|cited|used by|compared by|algorithm|features|description|installation|study|source|
 |------|--------|------------|----------|--------------|----|-------------|-----|-------|-----------|---------|--------|-----------|-----------|-----|------|
