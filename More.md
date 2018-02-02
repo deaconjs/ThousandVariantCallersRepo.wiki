@@ -13,6 +13,7 @@
 ## STR Callers
 |caller|orig pub|class|study|source|
 |------|--------|-----|-----|------|
+[STRetch|2017|str|[study](https://www.biorxiv.org/content/early/2017/12/23/159228)|[source](https://github.com/Oshlack/STRetch)|
 |hipSTR|2016|STR|[study](http://www.biorxiv.org/content/early/2016/09/27/077727)|[source](https://hipstr-tool.github.io/HipSTR/)|
 
 
