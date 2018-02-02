@@ -59,8 +59,8 @@ marginAlign|2015|SNV|nanopore|[study](https://www.ncbi.nlm.nih.gov/pmc/articles/
 
 ## de novo Filters
 
-|caller|orig pub|class|input|type|from|validated vs.|cited|used by|compared by|algorithm|features|description|installation|study|source|
-|------|--------|------------|----------|--------------|----|-------------|-----|-------|-----------|---------|--------|-----------|-----------|-----|------|
+|caller|orig pub|class|input|study|source|
+|------|--------|-----|-----|-----|------|
 |denovolyzer|2015|SNV/indel|vcf|de novo|[study](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4606471/)||
 |Triodenovo|2015|SNV|vcfs|germ|[study](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4410659/)|[source](http://genome.sph.umich.edu/wiki/Triodenovo#Download)|
 |MendelScan|2014|SNV/indel|vcfs exome|germ|[study](https://www.ncbi.nlm.nih.gov/pubmed/24560519)|[source](https://github.com/genome/mendelscan)|
