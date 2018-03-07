@@ -21,10 +21,10 @@
 
 |caller|orig pub|class|input|study|source|
 |------|--------|-----|-----|-----|------|
-|AIRVF|2017|SNV|pyro filter|[study](https://academic.oup.com/bioinformatics/advance-article-abstract/doi/10.1093/bioinformatics/btx719/4596945?redirectedFrom=fulltext)|[source](https://sourceforge.net/projects/airvf/)|
-|DUDE-Seq|2017|SNV|pyro filter|[study](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0181463)|[source](https://github.com/datasnu/dude-seq)|
-|NoDe|2015|SNV|pyro filter|[study](https://bmcbioinformatics.biomedcentral.com/articles/10.1186/s12859-015-0520-5)|[source](https://github.com/M-Mysara/NoDe)|
-|FlowCLUS|2015|pyro RNA filter|[study](https://bmcbioinformatics.biomedcentral.com/articles/10.1186/s12859-015-0532-1)|[source](https://github.com/jsh58/FlowClus)|
+|AIRVF|2017|DNA|pyro filter|[study](https://academic.oup.com/bioinformatics/advance-article-abstract/doi/10.1093/bioinformatics/btx719/4596945?redirectedFrom=fulltext)|[source](https://sourceforge.net/projects/airvf/)|
+|DUDE-Seq|2017|DNA|pyro filter|[study](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0181463)|[source](https://github.com/datasnu/dude-seq)|
+|NoDe|2015|DNA|pyro filter|[study](https://bmcbioinformatics.biomedcentral.com/articles/10.1186/s12859-015-0520-5)|[source](https://github.com/M-Mysara/NoDe)|
+|FlowCLUS|2015|RNA|pyro filter|[study](https://bmcbioinformatics.biomedcentral.com/articles/10.1186/s12859-015-0532-1)|[source](https://github.com/jsh58/FlowClus)|
 |otg-snpcaller|2014|SNV|torrent|[study](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0097507)|available?|
 R453Plus1toolbox|2011|SNV|454|[study](https://academic.oup.com/bioinformatics/article/27/8/1162/228803/R453Plus1Toolbox-an-R-Bioconductor-package-for)|[source](http://www.bioconductor.org/packages/2.10/bioc/html/R453Plus1Toolbox.html)|
 |pyroHMMsnp|2013|SNV|torrent/454|[study](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3711422/)|[source](https://github.com/homopolymer/PyroTools/)|
